@@ -7,17 +7,17 @@
     "base_contract transfers: HTTP Error 403: Forbidden",
     "arb_contract transfers: HTTP Error 403: Forbidden",
     "polygon_deposit transfers: HTTP Error 403: Forbidden",
-    "arb_old transfers: HTTP Error 403: Forbidden",
     "base_e80f transfers: HTTP Error 403: Forbidden",
+    "arb_old transfers: HTTP Error 403: Forbidden",
     "base_old transfers: HTTP Error 403: Forbidden"
   ],
-  "generated_at": "2026-11-28T22:52:56Z",
+  "generated_at": "2026-11-28T23:05:32Z",
   "schema_version": 1,
   "totals": {
-    "change_24h": 3173045.16,
-    "change_7d": -48141.7,
+    "change_24h": 3164060.64,
+    "change_7d": 722355.34,
     "partial": false,
-    "usdc": 3809374.75,
+    "usdc": 3800390.23,
     "wallets_included": 14,
     "wallets_read_ok": 14
   },
@@ -109,8 +109,8 @@
       "address": "0x55133c825603E6A5b9E911ABAb23e75Dc3Bb07aF",
       "attribution": "observed",
       "chain": "base",
-      "change_24h": 2441015.71,
-      "change_7d": 456952.01,
+      "change_24h": 2433668.65,
+      "change_7d": 1144563.58,
       "decimals": 6,
       "explorer": "https://base.blockscout.com/address/0x55133c825603E6A5b9E911ABAb23e75Dc3Bb07aF",
       "history_key": "base_contract",
@@ -123,14 +123,14 @@
       "stale": false,
       "token": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "token_symbol": "USDC",
-      "usdc": 2736073.33
+      "usdc": 2728726.27
     },
     {
       "address": "0xB2F86eAE1197032Fa85389cc6c0F3b06B58Dd1Ea",
       "attribution": "observed",
       "chain": "arbitrum",
-      "change_24h": 800841.68,
-      "change_7d": -379333.38,
+      "change_24h": 799204.22,
+      "change_7d": -296447.91,
       "decimals": 6,
       "explorer": "https://arbitrum.blockscout.com/address/0xB2F86eAE1197032Fa85389cc6c0F3b06B58Dd1Ea",
       "history_key": "arb_contract",
@@ -143,7 +143,7 @@
       "stale": false,
       "token": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
       "token_symbol": "USDC",
-      "usdc": 939637.06
+      "usdc": 937999.6
     },
     {
       "address": "0xE80F92077131b9890599E418AE323de71cE1C35a",
