@@ -1,6 +1,6 @@
 {
   "charts": {
-    "as_of": "2026-11-30T18:14:21Z",
+    "as_of": "2026-11-30T18:27:09Z",
     "daily_flows": [
       {
         "date": "2026-10-31",
@@ -375,8 +375,8 @@
     },
     "bsc_contract": {
       "covered_from": "2026-09-21T21:10:12Z",
-      "high_block": 136660417,
-      "latest_block": 136660417,
+      "high_block": 136662131,
+      "latest_block": 136662131,
       "low_block": 123250759,
       "reached_cutoff": true,
       "seconds": 0.4,
@@ -384,8 +384,8 @@
     },
     "bsc_old": {
       "covered_from": "2026-09-21T21:25:29Z",
-      "high_block": 136660418,
-      "latest_block": 136660418,
+      "high_block": 136662132,
+      "latest_block": 136662132,
       "low_block": 123252797,
       "reached_cutoff": true,
       "seconds": 0.4,
@@ -454,7 +454,7 @@
       "user_deposits": 0.0
     }
   },
-  "generated_at": "2026-11-30T18:14:21Z",
+  "generated_at": "2026-11-30T18:27:09Z",
   "large_moves": [
     {
       "amount": 1500000.0,
@@ -470,6 +470,21 @@
       "wallet_address": "0x267EbfbcBb7020F200c2749Ee441E12574d60C6c",
       "wallet_id": "treasury_safe_eth",
       "wallet_role": "Treasury Safe"
+    },
+    {
+      "amount": 29605.6,
+      "chain": "ethereum",
+      "classification": null,
+      "counterparty": "0x5c7BCd6E7De5423a257D81B442095A1a6ced35C5",
+      "counterparty_label": null,
+      "direction": "out",
+      "method": "processSending",
+      "t": "2026-11-30T18:08:11Z",
+      "tx": "0x93863b6207337b72df85b689f4b31468386be9f6bfd8556178236c2d31dcf9a8",
+      "tx_url": "https://eth.blockscout.com/tx/0x93863b6207337b72df85b689f4b31468386be9f6bfd8556178236c2d31dcf9a8",
+      "wallet_address": "0xE80F92077131b9890599E418AE323de71cE1C35a",
+      "wallet_id": "eth_deposit",
+      "wallet_role": "Current payout/deposit contract"
     },
     {
       "amount": 18142.93,
@@ -2741,7 +2756,7 @@
     "address": "0x919386306C47b2Fe1036e3B4F7C40D22D2461a23",
     "explorer": "https://explorer.zksync.io/tx/0x4688a22bb837dbf21058110b1db7ac857ec102dac7080912f0c4f3d8b67304e5",
     "note": "Newest transaction returned by the zkSync Era block explorer API (newest-first, page 1). router() on the Ethereum proxy 0xE80F92077131b9890599E418AE323de71cE1C35a returns this contract address.",
-    "queried_at": "2026-11-30T18:14:22Z",
+    "queried_at": "2026-11-30T18:27:10Z",
     "received_at": "2025-04-02T14:05:19.959Z",
     "source": "https://block-explorer-api.mainnet.zksync.io",
     "status": "verified",
