@@ -1,6 +1,6 @@
 {
   "charts": {
-    "as_of": "2026-12-01T00:34:59Z",
+    "as_of": "2026-12-01T00:47:45Z",
     "daily_flows": [
       {
         "date": "2026-11-01",
@@ -245,10 +245,10 @@
       {
         "date": "2026-12-01",
         "deposits": 0.0,
-        "net": 0.0,
+        "net": 200000.0,
         "payout_count": 0,
         "payouts": 0.0,
-        "topups": 0.0
+        "topups": 200000.0
       }
     ],
     "last_topup": {
@@ -375,20 +375,20 @@
     },
     "bsc_contract": {
       "covered_from": "2026-09-21T21:10:12Z",
-      "high_block": 136711162,
-      "latest_block": 136711162,
+      "high_block": 136712866,
+      "latest_block": 136712866,
       "low_block": 123250759,
       "reached_cutoff": true,
-      "seconds": 0.4,
+      "seconds": 1.1,
       "source": "eth_getLogs"
     },
     "bsc_old": {
       "covered_from": "2026-09-21T21:25:29Z",
-      "high_block": 136711163,
-      "latest_block": 136711163,
+      "high_block": 136712869,
+      "latest_block": 136712869,
       "low_block": 123252797,
       "reached_cutoff": true,
-      "seconds": 0.6,
+      "seconds": 1.0,
       "source": "eth_getLogs"
     },
     "eth_deposit": {
@@ -432,30 +432,60 @@
     "1": {
       "days": 1,
       "filtered_outflows": 0.0,
-      "net": 150000.0,
+      "net": 350000.0,
       "partial_wallets": [],
-      "treasury_topups": 150000.0,
+      "treasury_topups": 350000.0,
       "user_deposits": 0.0
     },
     "30": {
       "days": 30,
       "filtered_outflows": 66938.81,
-      "net": 575546.08,
+      "net": 775546.08,
       "partial_wallets": [],
-      "treasury_topups": 600000.0,
+      "treasury_topups": 800000.0,
       "user_deposits": 42484.89
     },
     "7": {
       "days": 7,
       "filtered_outflows": 46821.18,
-      "net": 103178.82,
+      "net": 303178.82,
       "partial_wallets": [],
-      "treasury_topups": 150000.0,
+      "treasury_topups": 350000.0,
       "user_deposits": 0.0
     }
   },
-  "generated_at": "2026-12-01T00:34:59Z",
+  "generated_at": "2026-12-01T00:47:45Z",
   "large_moves": [
+    {
+      "amount": 10001.01,
+      "chain": "ethereum",
+      "classification": null,
+      "counterparty": "0x5c7BCd6E7De5423a257D81B442095A1a6ced35C5",
+      "counterparty_label": null,
+      "direction": "out",
+      "method": "processSending",
+      "t": "2026-12-01T00:42:59Z",
+      "tx": "0x9c4e24242b252a69910e5a49549334e7057c2cc3b0184f8d3d98a4d788b1729d",
+      "tx_url": "https://eth.blockscout.com/tx/0x9c4e24242b252a69910e5a49549334e7057c2cc3b0184f8d3d98a4d788b1729d",
+      "wallet_address": "0xE80F92077131b9890599E418AE323de71cE1C35a",
+      "wallet_id": "eth_deposit",
+      "wallet_role": "Current payout/deposit contract"
+    },
+    {
+      "amount": 200000.0,
+      "chain": "ethereum",
+      "classification": null,
+      "counterparty": "0xCD531Ae9EFCCE479654c4926dec5F6209531Ca7b",
+      "counterparty_label": "Coinbase Prime 1",
+      "direction": "in",
+      "method": "transfer",
+      "t": "2026-12-01T00:31:23Z",
+      "tx": "0xc5e89f5875ebabef63c3a164f95ce1d6a890a8d11f1db80ed230ad82b5b6f89a",
+      "tx_url": "https://eth.blockscout.com/tx/0xc5e89f5875ebabef63c3a164f95ce1d6a890a8d11f1db80ed230ad82b5b6f89a",
+      "wallet_address": "0xE80F92077131b9890599E418AE323de71cE1C35a",
+      "wallet_id": "eth_deposit",
+      "wallet_role": "Current payout/deposit contract"
+    },
     {
       "amount": 150000.0,
       "chain": "ethereum",
@@ -2766,7 +2796,7 @@
     "address": "0x919386306C47b2Fe1036e3B4F7C40D22D2461a23",
     "explorer": "https://explorer.zksync.io/tx/0x4688a22bb837dbf21058110b1db7ac857ec102dac7080912f0c4f3d8b67304e5",
     "note": "Newest transaction returned by the zkSync Era block explorer API (newest-first, page 1). router() on the Ethereum proxy 0xE80F92077131b9890599E418AE323de71cE1C35a returns this contract address.",
-    "queried_at": "2026-12-01T00:35:00Z",
+    "queried_at": "2026-12-01T00:47:48Z",
     "received_at": "2025-04-02T14:05:19.959Z",
     "source": "https://block-explorer-api.mainnet.zksync.io",
     "status": "verified",
