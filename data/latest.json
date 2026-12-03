@@ -11,13 +11,13 @@
     "arb_old transfers: HTTP Error 403: Forbidden",
     "base_old transfers: HTTP Error 403: Forbidden"
   ],
-  "generated_at": "2026-12-03T06:33:26Z",
+  "generated_at": "2026-12-03T06:46:03Z",
   "schema_version": 1,
   "totals": {
-    "change_24h": 684467.69,
-    "change_7d": -1064264.61,
+    "change_24h": 681942.21,
+    "change_7d": -1063560.17,
     "partial": false,
-    "usdc": 3814084.21,
+    "usdc": 3811558.73,
     "wallets_included": 14,
     "wallets_read_ok": 14
   },
@@ -109,8 +109,8 @@
       "address": "0x55133c825603E6A5b9E911ABAb23e75Dc3Bb07aF",
       "attribution": "observed",
       "chain": "base",
-      "change_24h": -14796.99,
-      "change_7d": -902029.93,
+      "change_24h": -16324.81,
+      "change_7d": -900506.3,
       "decimals": 6,
       "explorer": "https://base.blockscout.com/address/0x55133c825603E6A5b9E911ABAb23e75Dc3Bb07aF",
       "history_key": "base_contract",
@@ -123,14 +123,14 @@
       "stale": false,
       "token": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "token_symbol": "USDC",
-      "usdc": 2256842.06
+      "usdc": 2255314.24
     },
     {
       "address": "0xB2F86eAE1197032Fa85389cc6c0F3b06B58Dd1Ea",
       "attribution": "observed",
       "chain": "arbitrum",
-      "change_24h": 757857.44,
-      "change_7d": -331511.12,
+      "change_24h": 756859.78,
+      "change_7d": -332330.31,
       "decimals": 6,
       "explorer": "https://arbitrum.blockscout.com/address/0xB2F86eAE1197032Fa85389cc6c0F3b06B58Dd1Ea",
       "history_key": "arb_contract",
@@ -143,7 +143,7 @@
       "stale": false,
       "token": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
       "token_symbol": "USDC",
-      "usdc": 1152979.85
+      "usdc": 1151982.19
     },
     {
       "address": "0xE80F92077131b9890599E418AE323de71cE1C35a",
