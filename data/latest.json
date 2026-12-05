@@ -11,18 +11,43 @@
     "arb_old transfers: HTTP Error 403: Forbidden",
     "base_old transfers: HTTP Error 403: Forbidden"
   ],
-  "generated_at": "2026-12-05T16:50:59Z",
+  "generated_at": "2026-12-05T17:03:36Z",
   "schema_version": 1,
   "totals": {
-    "change_24h": 1046876.22,
-    "change_7d": 307141.06,
+    "change_24h": 1043507.05,
+    "change_7d": 305795.63,
     "partial": false,
-    "usdc": 4250742.23,
+    "usdc": 4236596.45,
     "wallets_included": 14,
     "wallets_read_ok": 14
   },
-  "transfers_since_last_run": [],
-  "transfers_since_last_run_count": 0,
+  "transfers_since_last_run": [
+    {
+      "amount": 167.11,
+      "chain": "ethereum",
+      "counterparty": "0x5c7BCd6E7De5423a257D81B442095A1a6ced35C5",
+      "direction": "out",
+      "method": "processSending",
+      "t": "2026-12-05T16:50:11Z",
+      "tx": "0x1c566cdecf9ec4d52076ec85c3882fdf5e5249d903a369e820b67ee0d7e71835",
+      "tx_url": "https://eth.blockscout.com/tx/0x1c566cdecf9ec4d52076ec85c3882fdf5e5249d903a369e820b67ee0d7e71835",
+      "wallet_id": "eth_deposit",
+      "wallet_role": "Current payout/deposit contract"
+    },
+    {
+      "amount": 35.32,
+      "chain": "ethereum",
+      "counterparty": "0x5c7BCd6E7De5423a257D81B442095A1a6ced35C5",
+      "direction": "out",
+      "method": "processSending",
+      "t": "2026-12-05T16:46:59Z",
+      "tx": "0xc7b910658d71a4c07a3379dbed8abbb7962d6a0b1c044c21939d295a0f7e9898",
+      "tx_url": "https://eth.blockscout.com/tx/0xc7b910658d71a4c07a3379dbed8abbb7962d6a0b1c044c21939d295a0f7e9898",
+      "wallet_id": "eth_deposit",
+      "wallet_role": "Current payout/deposit contract"
+    }
+  ],
+  "transfers_since_last_run_count": 2,
   "transfers_since_last_run_truncated": false,
   "wallets": [
     {
@@ -109,8 +134,8 @@
       "address": "0x55133c825603E6A5b9E911ABAb23e75Dc3Bb07aF",
       "attribution": "observed",
       "chain": "base",
-      "change_24h": 1148692.47,
-      "change_7d": 148421.36,
+      "change_24h": 1143437.37,
+      "change_7d": 142957.84,
       "decimals": 6,
       "explorer": "https://base.blockscout.com/address/0x55133c825603E6A5b9E911ABAb23e75Dc3Bb07aF",
       "history_key": "base_contract",
@@ -123,14 +148,14 @@
       "stale": false,
       "token": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "token_symbol": "USDC",
-      "usdc": 3013270.62
+      "usdc": 3000711.94
     },
     {
       "address": "0xB2F86eAE1197032Fa85389cc6c0F3b06B58Dd1Ea",
       "attribution": "observed",
       "chain": "arbitrum",
-      "change_24h": -92969.4,
-      "change_7d": -61409.11,
+      "change_24h": -91083.47,
+      "change_7d": -62290.02,
       "decimals": 6,
       "explorer": "https://arbitrum.blockscout.com/address/0xB2F86eAE1197032Fa85389cc6c0F3b06B58Dd1Ea",
       "history_key": "arb_contract",
@@ -143,7 +168,7 @@
       "stale": false,
       "token": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
       "token_symbol": "USDC",
-      "usdc": 886632.33
+      "usdc": 885045.23
     },
     {
       "address": "0xE80F92077131b9890599E418AE323de71cE1C35a",
@@ -250,7 +275,7 @@
       "attribution": "observed",
       "chain": "arbitrum",
       "change_24h": 60801.25,
-      "change_7d": 45168.95,
+      "change_7d": 50167.95,
       "decimals": 6,
       "explorer": "https://arbitrum.blockscout.com/address/0x80C526d1c2fddADB3Cd39810cd7A79E07b0EDa00",
       "history_key": "arb_old",
