@@ -1,15 +1,7 @@
 {
   "charts": {
-    "as_of": "2026-12-04T21:11:29Z",
+    "as_of": "2026-12-05T00:01:14Z",
     "daily_flows": [
-      {
-        "date": "2026-11-04",
-        "deposits": 0.0,
-        "net": 0.0,
-        "payout_count": 0,
-        "payouts": 0.0,
-        "topups": 0.0
-      },
       {
         "date": "2026-11-05",
         "deposits": 12425.0,
@@ -249,13 +241,21 @@
         "payout_count": 0,
         "payouts": 0.0,
         "topups": 0.0
+      },
+      {
+        "date": "2026-12-05",
+        "deposits": 0.0,
+        "net": 0.0,
+        "payout_count": 0,
+        "payouts": 0.0,
+        "topups": 0.0
       }
     ],
     "last_topup": {
-      "amount": 1000000.0,
+      "amount": 2000000.0,
       "chain": "ethereum",
-      "kind": "safe_to_lifi",
-      "t": "2026-12-04T01:34:35Z"
+      "kind": "coinbase_prime_to_safe",
+      "t": "2026-12-04T22:39:23Z"
     },
     "pace_7d": {
       "per_day": 0.0,
@@ -297,7 +297,7 @@
         {
           "source": "Coinbase Prime",
           "target": "Treasury Safe",
-          "value": 19500000.0
+          "value": 21500000.0
         },
         {
           "source": "Treasury Safe",
@@ -375,20 +375,20 @@
     },
     "bsc_contract": {
       "covered_from": "2026-09-21T21:10:12Z",
-      "high_block": 137448857,
-      "latest_block": 137448857,
+      "high_block": 137471497,
+      "latest_block": 137471497,
       "low_block": 123250759,
       "reached_cutoff": true,
-      "seconds": 0.4,
+      "seconds": 8.6,
       "source": "eth_getLogs"
     },
     "bsc_old": {
       "covered_from": "2026-09-21T21:25:29Z",
-      "high_block": 137448858,
-      "latest_block": 137448858,
+      "high_block": 137471516,
+      "latest_block": 137471516,
       "low_block": 123252797,
       "reached_cutoff": true,
-      "seconds": 0.3,
+      "seconds": 4.7,
       "source": "eth_getLogs"
     },
     "eth_deposit": {
@@ -454,8 +454,38 @@
       "user_deposits": 0.0
     }
   },
-  "generated_at": "2026-12-04T21:11:29Z",
+  "generated_at": "2026-12-05T00:01:14Z",
   "large_moves": [
+    {
+      "amount": 2000000.0,
+      "chain": "ethereum",
+      "classification": null,
+      "counterparty": "0xCD531Ae9EFCCE479654c4926dec5F6209531Ca7b",
+      "counterparty_label": "Coinbase Prime 1",
+      "direction": "in",
+      "method": "transfer",
+      "t": "2026-12-04T22:39:23Z",
+      "tx": "0xa3caef7e7d38ae7a6656185678b8b22b5c7b3baa1b80bb6cb7f91aea26240fc7",
+      "tx_url": "https://eth.blockscout.com/tx/0xa3caef7e7d38ae7a6656185678b8b22b5c7b3baa1b80bb6cb7f91aea26240fc7",
+      "wallet_address": "0x267EbfbcBb7020F200c2749Ee441E12574d60C6c",
+      "wallet_id": "treasury_safe_eth",
+      "wallet_role": "Treasury Safe"
+    },
+    {
+      "amount": 17151.72,
+      "chain": "ethereum",
+      "classification": null,
+      "counterparty": "0x5c7BCd6E7De5423a257D81B442095A1a6ced35C5",
+      "counterparty_label": null,
+      "direction": "out",
+      "method": "processSending",
+      "t": "2026-12-04T21:07:59Z",
+      "tx": "0x1df00baa081759798cb9147fc7d875b2df0a3bf50dcbde3dc5bcced1e47fbfa9",
+      "tx_url": "https://eth.blockscout.com/tx/0x1df00baa081759798cb9147fc7d875b2df0a3bf50dcbde3dc5bcced1e47fbfa9",
+      "wallet_address": "0xE80F92077131b9890599E418AE323de71cE1C35a",
+      "wallet_id": "eth_deposit",
+      "wallet_role": "Current payout/deposit contract"
+    },
     {
       "amount": 48995.84,
       "chain": "ethereum",
@@ -1533,6 +1563,21 @@
   "schema_version": 1,
   "topups": [
     {
+      "amount": 2000000.0,
+      "chain": "ethereum",
+      "counterparty": "0xCD531Ae9EFCCE479654c4926dec5F6209531Ca7b",
+      "counterparty_label": "Coinbase Prime 1",
+      "direction": "in",
+      "inferred": false,
+      "kind": "coinbase_prime_to_safe",
+      "method": "transfer",
+      "t": "2026-12-04T22:39:23Z",
+      "tx": "0xa3caef7e7d38ae7a6656185678b8b22b5c7b3baa1b80bb6cb7f91aea26240fc7",
+      "tx_url": "https://eth.blockscout.com/tx/0xa3caef7e7d38ae7a6656185678b8b22b5c7b3baa1b80bb6cb7f91aea26240fc7",
+      "wallet_id": "treasury_safe_eth",
+      "wallet_role": "Treasury Safe"
+    },
+    {
       "amount": 1000000.0,
       "chain": "ethereum",
       "counterparty": "0x1231DEB6f5749EF6cE6943a275A1D3E7486F4EaE",
@@ -2108,7 +2153,7 @@
       "amounts": {
         "bridge_to_contract": 0.0,
         "coinbase_hot_to_contract": 0.0,
-        "coinbase_prime_to_safe": 19500000.0,
+        "coinbase_prime_to_safe": 21500000.0,
         "inferred_lifi_to_contract": 0.0,
         "moved_to_custody": 0.0,
         "safe_to_contract": 0.0,
@@ -2126,7 +2171,7 @@
       "amounts": {
         "bridge_to_contract": 0.0,
         "coinbase_hot_to_contract": 0.0,
-        "coinbase_prime_to_safe": 4000000.0,
+        "coinbase_prime_to_safe": 6000000.0,
         "inferred_lifi_to_contract": 0.0,
         "moved_to_custody": 0.0,
         "safe_to_contract": 0.0,
@@ -2162,13 +2207,8 @@
           "volume": 0.0
         },
         "90": {
-          "count": 1019,
+          "count": 1018,
           "daily": [
-            {
-              "count": 1,
-              "date": "2026-09-05",
-              "volume": 200.0
-            },
             {
               "count": 2,
               "date": "2026-09-09",
@@ -2292,8 +2332,8 @@
           ],
           "max": 51996.77,
           "median": 100.0,
-          "unique_recipients": 448,
-          "volume": 831799.18
+          "unique_recipients": 447,
+          "volume": 831599.18
         }
       }
     },
@@ -2815,7 +2855,7 @@
     "address": "0x919386306C47b2Fe1036e3B4F7C40D22D2461a23",
     "explorer": "https://explorer.zksync.io/tx/0x4688a22bb837dbf21058110b1db7ac857ec102dac7080912f0c4f3d8b67304e5",
     "note": "Newest transaction returned by the zkSync Era block explorer API (newest-first, page 1). router() on the Ethereum proxy 0xE80F92077131b9890599E418AE323de71cE1C35a returns this contract address.",
-    "queried_at": "2026-12-04T21:11:31Z",
+    "queried_at": "2026-12-05T00:01:19Z",
     "received_at": "2025-04-02T14:05:19.959Z",
     "source": "https://block-explorer-api.mainnet.zksync.io",
     "status": "verified",
