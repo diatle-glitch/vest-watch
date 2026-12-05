@@ -1,11 +1,11 @@
 {
   "charts": {
-    "as_of": "2026-12-05T01:17:35Z",
+    "as_of": "2026-12-05T01:30:19Z",
     "daily_flows": [
       {
         "date": "2026-11-05",
-        "deposits": 12425.0,
-        "net": 12425.0,
+        "deposits": 7425.0,
+        "net": 7425.0,
         "payout_count": 0,
         "payouts": 0.0,
         "topups": 0.0
@@ -302,7 +302,7 @@
         {
           "source": "Treasury Safe",
           "target": "Payout contracts",
-          "value": 19500000.05
+          "value": 19100000.05
         },
         {
           "source": "Payout contracts",
@@ -375,8 +375,8 @@
     },
     "bsc_contract": {
       "covered_from": "2026-09-21T21:10:12Z",
-      "high_block": 137481678,
-      "latest_block": 137481678,
+      "high_block": 137483360,
+      "latest_block": 137483360,
       "low_block": 123250759,
       "reached_cutoff": true,
       "seconds": 0.5,
@@ -384,8 +384,8 @@
     },
     "bsc_old": {
       "covered_from": "2026-09-21T21:25:29Z",
-      "high_block": 137481679,
-      "latest_block": 137481679,
+      "high_block": 137483361,
+      "latest_block": 137483361,
       "low_block": 123252797,
       "reached_cutoff": true,
       "seconds": 0.4,
@@ -440,10 +440,10 @@
     "30": {
       "days": 30,
       "filtered_outflows": 52404.65,
-      "net": 770480.43,
+      "net": 765480.43,
       "partial_wallets": [],
       "treasury_topups": 800000.0,
-      "user_deposits": 22885.08
+      "user_deposits": 17885.08
     },
     "7": {
       "days": 7,
@@ -454,7 +454,7 @@
       "user_deposits": 0.0
     }
   },
-  "generated_at": "2026-12-05T01:17:35Z",
+  "generated_at": "2026-12-05T01:30:19Z",
   "large_moves": [
     {
       "amount": 2000000.0,
@@ -1475,21 +1475,6 @@
       "wallet_address": "0x267EbfbcBb7020F200c2749Ee441E12574d60C6c",
       "wallet_id": "treasury_safe_eth",
       "wallet_role": "Treasury Safe"
-    },
-    {
-      "amount": 400000.0,
-      "chain": "ethereum",
-      "classification": null,
-      "counterparty": "0x1231DEB6f5749EF6cE6943a275A1D3E7486F4EaE",
-      "counterparty_label": "LI.FI diamond",
-      "direction": "out",
-      "method": "0x710a9f68",
-      "t": "2026-11-05T01:22:11Z",
-      "tx": "0xd6d1c7738d838d3171a76d633fa3c2db6f5c6dbb4f6cee7f9a40a18e77898766",
-      "tx_url": "https://eth.blockscout.com/tx/0xd6d1c7738d838d3171a76d633fa3c2db6f5c6dbb4f6cee7f9a40a18e77898766",
-      "wallet_address": "0x267EbfbcBb7020F200c2749Ee441E12574d60C6c",
-      "wallet_id": "treasury_safe_eth",
-      "wallet_role": "Treasury Safe"
     }
   ],
   "onchain": {
@@ -2101,21 +2086,6 @@
       "tx_url": "https://eth.blockscout.com/tx/0x65900035a8887cbe6831a38da2cfc567c5e31060d90de4cdcd5c50d71edf2fcc",
       "wallet_id": "treasury_safe_eth",
       "wallet_role": "Treasury Safe"
-    },
-    {
-      "amount": 400000.0,
-      "chain": "ethereum",
-      "counterparty": "0x1231DEB6f5749EF6cE6943a275A1D3E7486F4EaE",
-      "counterparty_label": "LI.FI diamond",
-      "direction": "out",
-      "inferred": false,
-      "kind": "safe_to_lifi",
-      "method": "0x710a9f68",
-      "t": "2026-11-05T01:22:11Z",
-      "tx": "0xd6d1c7738d838d3171a76d633fa3c2db6f5c6dbb4f6cee7f9a40a18e77898766",
-      "tx_url": "https://eth.blockscout.com/tx/0xd6d1c7738d838d3171a76d633fa3c2db6f5c6dbb4f6cee7f9a40a18e77898766",
-      "wallet_id": "treasury_safe_eth",
-      "wallet_role": "Treasury Safe"
     }
   ],
   "windows": {
@@ -2127,7 +2097,7 @@
         "inferred_lifi_to_contract": 0.0,
         "moved_to_custody": 0.0,
         "safe_to_contract": 0.0,
-        "safe_to_lifi": 19500000.05
+        "safe_to_lifi": 19100000.05
       },
       "by_chain": {
         "bridge_to_contract": {},
@@ -2825,7 +2795,7 @@
     "address": "0x919386306C47b2Fe1036e3B4F7C40D22D2461a23",
     "explorer": "https://explorer.zksync.io/tx/0x4688a22bb837dbf21058110b1db7ac857ec102dac7080912f0c4f3d8b67304e5",
     "note": "Newest transaction returned by the zkSync Era block explorer API (newest-first, page 1). router() on the Ethereum proxy 0xE80F92077131b9890599E418AE323de71cE1C35a returns this contract address.",
-    "queried_at": "2026-12-05T01:17:38Z",
+    "queried_at": "2026-12-05T01:30:20Z",
     "received_at": "2025-04-02T14:05:19.959Z",
     "source": "https://block-explorer-api.mainnet.zksync.io",
     "status": "verified",
