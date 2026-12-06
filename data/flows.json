@@ -1,6 +1,6 @@
 {
   "charts": {
-    "as_of": "2026-12-06T01:14:50Z",
+    "as_of": "2026-12-06T01:27:22Z",
     "daily_flows": [
       {
         "date": "2026-11-06",
@@ -375,20 +375,20 @@
     },
     "bsc_contract": {
       "covered_from": "2026-09-21T21:10:12Z",
-      "high_block": 137673185,
-      "latest_block": 137673185,
+      "high_block": 137674858,
+      "latest_block": 137674858,
       "low_block": 123250759,
       "reached_cutoff": true,
-      "seconds": 0.6,
+      "seconds": 0.7,
       "source": "eth_getLogs"
     },
     "bsc_old": {
       "covered_from": "2026-09-21T21:25:29Z",
-      "high_block": 137673186,
-      "latest_block": 137673186,
+      "high_block": 137674860,
+      "latest_block": 137674860,
       "low_block": 123252797,
       "reached_cutoff": true,
-      "seconds": 0.3,
+      "seconds": 0.7,
       "source": "eth_getLogs"
     },
     "eth_deposit": {
@@ -454,8 +454,38 @@
       "user_deposits": 0.0
     }
   },
-  "generated_at": "2026-12-06T01:14:50Z",
+  "generated_at": "2026-12-06T01:27:22Z",
   "large_moves": [
+    {
+      "amount": 10001.0,
+      "chain": "ethereum",
+      "classification": null,
+      "counterparty": "0x5c7BCd6E7De5423a257D81B442095A1a6ced35C5",
+      "counterparty_label": null,
+      "direction": "out",
+      "method": "processSending",
+      "t": "2026-12-06T01:16:35Z",
+      "tx": "0xd13bd7920eef9a337e701b6e1ce300f347b5ed0ded66980a97e9f590012e010b",
+      "tx_url": "https://eth.blockscout.com/tx/0xd13bd7920eef9a337e701b6e1ce300f347b5ed0ded66980a97e9f590012e010b",
+      "wallet_address": "0xE80F92077131b9890599E418AE323de71cE1C35a",
+      "wallet_id": "eth_deposit",
+      "wallet_role": "Current payout/deposit contract"
+    },
+    {
+      "amount": 10001.0,
+      "chain": "ethereum",
+      "classification": null,
+      "counterparty": "0x5c7BCd6E7De5423a257D81B442095A1a6ced35C5",
+      "counterparty_label": null,
+      "direction": "out",
+      "method": "processSending",
+      "t": "2026-12-06T01:15:35Z",
+      "tx": "0x39c956eec6647047d6b236d8a18b720ee37bebdcb9bfa55dbe5fbe4348165c32",
+      "tx_url": "https://eth.blockscout.com/tx/0x39c956eec6647047d6b236d8a18b720ee37bebdcb9bfa55dbe5fbe4348165c32",
+      "wallet_address": "0xE80F92077131b9890599E418AE323de71cE1C35a",
+      "wallet_id": "eth_deposit",
+      "wallet_role": "Current payout/deposit contract"
+    },
     {
       "amount": 49004.9,
       "chain": "ethereum",
@@ -2775,7 +2805,7 @@
     "address": "0x919386306C47b2Fe1036e3B4F7C40D22D2461a23",
     "explorer": "https://explorer.zksync.io/tx/0x4688a22bb837dbf21058110b1db7ac857ec102dac7080912f0c4f3d8b67304e5",
     "note": "Newest transaction returned by the zkSync Era block explorer API (newest-first, page 1). router() on the Ethereum proxy 0xE80F92077131b9890599E418AE323de71cE1C35a returns this contract address.",
-    "queried_at": "2026-12-06T01:14:51Z",
+    "queried_at": "2026-12-06T01:27:24Z",
     "received_at": "2025-04-02T14:05:19.959Z",
     "source": "https://block-explorer-api.mainnet.zksync.io",
     "status": "verified",

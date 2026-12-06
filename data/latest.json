@@ -2,8 +2,8 @@
   "checked_zero_usdc": [],
   "cursor_note": null,
   "errors": [
-    "treasury_safe_base transfers: HTTP Error 403: Forbidden",
     "treasury_safe_arb transfers: HTTP Error 403: Forbidden",
+    "treasury_safe_base transfers: HTTP Error 403: Forbidden",
     "base_contract transfers: HTTP Error 403: Forbidden",
     "arb_contract transfers: HTTP Error 403: Forbidden",
     "polygon_deposit transfers: HTTP Error 403: Forbidden",
@@ -11,31 +11,91 @@
     "arb_old transfers: HTTP Error 403: Forbidden",
     "base_old transfers: HTTP Error 403: Forbidden"
   ],
-  "generated_at": "2026-12-06T01:14:50Z",
+  "generated_at": "2026-12-06T01:27:22Z",
   "schema_version": 1,
   "totals": {
-    "change_24h": -3437255.08,
-    "change_7d": 552461.1,
+    "change_24h": -2806307.45,
+    "change_7d": 530162.53,
     "partial": false,
-    "usdc": 3901926.3,
+    "usdc": 3876079.77,
     "wallets_included": 14,
     "wallets_read_ok": 14
   },
   "transfers_since_last_run": [
     {
-      "amount": 713.83,
+      "amount": 1.0,
       "chain": "ethereum",
       "counterparty": "0x5c7BCd6E7De5423a257D81B442095A1a6ced35C5",
       "direction": "out",
       "method": "processSending",
-      "t": "2026-12-06T01:14:47Z",
-      "tx": "0x9f88c75eddf5198c0e94267ecba585fb7a4efe14c3e493180f727ff4b8397230",
-      "tx_url": "https://eth.blockscout.com/tx/0x9f88c75eddf5198c0e94267ecba585fb7a4efe14c3e493180f727ff4b8397230",
+      "t": "2026-12-06T01:17:59Z",
+      "tx": "0x84b8be65e8c81b699f1ae8112487a3d5785dea53d03340d028db463490240f63",
+      "tx_url": "https://eth.blockscout.com/tx/0x84b8be65e8c81b699f1ae8112487a3d5785dea53d03340d028db463490240f63",
+      "wallet_id": "eth_deposit",
+      "wallet_role": "Current payout/deposit contract"
+    },
+    {
+      "amount": 500.05,
+      "chain": "ethereum",
+      "counterparty": "0x5c7BCd6E7De5423a257D81B442095A1a6ced35C5",
+      "direction": "out",
+      "method": "processSending",
+      "t": "2026-12-06T01:17:47Z",
+      "tx": "0x0ed2159f8e279385a9098c239ac33feabffd481a20030cbd13892bdd78edca9d",
+      "tx_url": "https://eth.blockscout.com/tx/0x0ed2159f8e279385a9098c239ac33feabffd481a20030cbd13892bdd78edca9d",
+      "wallet_id": "eth_deposit",
+      "wallet_role": "Current payout/deposit contract"
+    },
+    {
+      "amount": 10001.0,
+      "chain": "ethereum",
+      "counterparty": "0x5c7BCd6E7De5423a257D81B442095A1a6ced35C5",
+      "direction": "out",
+      "method": "processSending",
+      "t": "2026-12-06T01:16:35Z",
+      "tx": "0xd13bd7920eef9a337e701b6e1ce300f347b5ed0ded66980a97e9f590012e010b",
+      "tx_url": "https://eth.blockscout.com/tx/0xd13bd7920eef9a337e701b6e1ce300f347b5ed0ded66980a97e9f590012e010b",
+      "wallet_id": "eth_deposit",
+      "wallet_role": "Current payout/deposit contract"
+    },
+    {
+      "amount": 10001.0,
+      "chain": "ethereum",
+      "counterparty": "0x5c7BCd6E7De5423a257D81B442095A1a6ced35C5",
+      "direction": "out",
+      "method": "processSending",
+      "t": "2026-12-06T01:15:35Z",
+      "tx": "0x39c956eec6647047d6b236d8a18b720ee37bebdcb9bfa55dbe5fbe4348165c32",
+      "tx_url": "https://eth.blockscout.com/tx/0x39c956eec6647047d6b236d8a18b720ee37bebdcb9bfa55dbe5fbe4348165c32",
+      "wallet_id": "eth_deposit",
+      "wallet_role": "Current payout/deposit contract"
+    },
+    {
+      "amount": 1.0,
+      "chain": "ethereum",
+      "counterparty": "0x5c7BCd6E7De5423a257D81B442095A1a6ced35C5",
+      "direction": "out",
+      "method": "processSending",
+      "t": "2026-12-06T01:15:11Z",
+      "tx": "0x4672bc16cede26060b1d2aa213a0fcad894d02619b4102238e9e0f6e0098926e",
+      "tx_url": "https://eth.blockscout.com/tx/0x4672bc16cede26060b1d2aa213a0fcad894d02619b4102238e9e0f6e0098926e",
+      "wallet_id": "eth_deposit",
+      "wallet_role": "Current payout/deposit contract"
+    },
+    {
+      "amount": 500.05,
+      "chain": "ethereum",
+      "counterparty": "0x5c7BCd6E7De5423a257D81B442095A1a6ced35C5",
+      "direction": "out",
+      "method": "processSending",
+      "t": "2026-12-06T01:14:59Z",
+      "tx": "0xe7eb124e7c816bd736c48d0169e20869d695030e3ce6386bc66bb2d046c60334",
+      "tx_url": "https://eth.blockscout.com/tx/0xe7eb124e7c816bd736c48d0169e20869d695030e3ce6386bc66bb2d046c60334",
       "wallet_id": "eth_deposit",
       "wallet_role": "Current payout/deposit contract"
     }
   ],
-  "transfers_since_last_run_count": 1,
+  "transfers_since_last_run_count": 6,
   "transfers_since_last_run_truncated": false,
   "wallets": [
     {
@@ -122,8 +182,8 @@
       "address": "0x55133c825603E6A5b9E911ABAb23e75Dc3Bb07aF",
       "attribution": "observed",
       "chain": "base",
-      "change_24h": -2086403.21,
-      "change_7d": 300087.61,
+      "change_24h": -1434093.9,
+      "change_7d": 298503.93,
       "decimals": 6,
       "explorer": "https://base.blockscout.com/address/0x55133c825603E6A5b9E911ABAb23e75Dc3Bb07aF",
       "history_key": "base_contract",
@@ -136,14 +196,14 @@
       "stale": false,
       "token": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "token_symbol": "USDC",
-      "usdc": 2775639.71
+      "usdc": 2771154.86
     },
     {
       "address": "0xB2F86eAE1197032Fa85389cc6c0F3b06B58Dd1Ea",
       "attribution": "observed",
       "chain": "arbitrum",
-      "change_24h": 810686.94,
-      "change_7d": 138284.32,
+      "change_24h": 810329.39,
+      "change_7d": 138573.56,
       "decimals": 6,
       "explorer": "https://arbitrum.blockscout.com/address/0xB2F86eAE1197032Fa85389cc6c0F3b06B58Dd1Ea",
       "history_key": "arb_contract",
@@ -156,14 +216,14 @@
       "stale": false,
       "token": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
       "token_symbol": "USDC",
-      "usdc": 886485.95
+      "usdc": 886128.4
     },
     {
       "address": "0xE80F92077131b9890599E418AE323de71cE1C35a",
       "attribution": "contract source",
       "chain": "ethereum",
-      "change_24h": -50439.81,
-      "change_7d": 124722.47,
+      "change_24h": -71443.94,
+      "change_7d": 103718.34,
       "decimals": 6,
       "explorer": "https://eth.blockscout.com/address/0xE80F92077131b9890599E418AE323de71cE1C35a",
       "history_key": "eth_deposit",
@@ -176,7 +236,7 @@
       "stale": false,
       "token": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
       "token_symbol": "USDC",
-      "usdc": 210409.04
+      "usdc": 189404.91
     },
     {
       "address": "0xE80F92077131b9890599E418AE323de71cE1C35a",
