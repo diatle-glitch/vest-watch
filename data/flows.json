@@ -1,15 +1,7 @@
 {
   "charts": {
-    "as_of": "2026-12-12T17:14:58Z",
+    "as_of": "2026-12-13T07:00:07Z",
     "daily_flows": [
-      {
-        "date": "2026-11-12",
-        "deposits": 0.0,
-        "net": 0.0,
-        "payout_count": 0,
-        "payouts": 0.0,
-        "topups": 0.0
-      },
       {
         "date": "2026-11-13",
         "deposits": 0.0,
@@ -245,6 +237,14 @@
       {
         "date": "2026-12-12",
         "deposits": 0.0,
+        "net": -68290.86,
+        "payout_count": 1,
+        "payouts": 68290.86,
+        "topups": 0.0
+      },
+      {
+        "date": "2026-12-13",
+        "deposits": 0.0,
         "net": 0.0,
         "payout_count": 0,
         "payouts": 0.0,
@@ -258,8 +258,8 @@
       "t": "2026-12-12T02:11:59Z"
     },
     "pace_7d": {
-      "per_day": 211.16,
-      "volume": 1478.15
+      "per_day": 9967.0,
+      "volume": 69769.01
     },
     "payout_buckets": [
       {
@@ -283,14 +283,14 @@
         "volume": 0.0
       },
       {
-        "count": 1,
+        "count": 2,
         "label": "Over $20k",
-        "volume": 46493.22
+        "volume": 114784.08
       }
     ],
     "payouts_24h": {
-      "count": 0,
-      "volume": 0.0
+      "count": 1,
+      "volume": 68290.86
     },
     "sankey": {
       "links": [
@@ -307,7 +307,7 @@
         {
           "source": "Payout contracts",
           "target": "Recipients",
-          "value": 53882.8
+          "value": 122173.66
         }
       ],
       "window_days": 30
@@ -375,25 +375,27 @@
     },
     "bsc_contract": {
       "covered_from": "2026-09-21T21:10:12Z",
-      "high_block": 138952405,
-      "latest_block": 138952405,
+      "high_block": 139062306,
+      "latest_block": 139062306,
       "low_block": 123250759,
       "reached_cutoff": true,
-      "seconds": 54.5,
+      "seconds": 30.3,
       "source": "eth_getLogs"
     },
     "bsc_old": {
       "covered_from": "2026-09-21T21:25:29Z",
-      "high_block": 138952526,
-      "latest_block": 138952526,
+      "high_block": 139062374,
+      "latest_block": 139062374,
       "low_block": 123252797,
       "reached_cutoff": true,
-      "seconds": 42.3,
+      "seconds": 19.9,
       "source": "eth_getLogs"
     },
     "eth_deposit": {
-      "error": "HTTP Error 500: Internal Server Error",
-      "reached_cutoff": true
+      "pages": 1,
+      "reached_cutoff": true,
+      "resume": null,
+      "source": "https://eth.blockscout.com"
     },
     "op_deposit": {
       "pages": 1,
@@ -429,31 +431,46 @@
   "flow_summary": {
     "1": {
       "days": 1,
-      "filtered_outflows": 0.0,
-      "net": 0.0,
+      "filtered_outflows": 68290.86,
+      "net": -68290.86,
       "partial_wallets": [],
       "treasury_topups": 0.0,
       "user_deposits": 0.0
     },
     "30": {
       "days": 30,
-      "filtered_outflows": 53882.8,
-      "net": 956121.63,
+      "filtered_outflows": 122173.66,
+      "net": 887830.77,
       "partial_wallets": [],
       "treasury_topups": 1000000.0,
       "user_deposits": 10004.43
     },
     "7": {
       "days": 7,
-      "filtered_outflows": 1478.15,
-      "net": 198526.85,
+      "filtered_outflows": 69769.01,
+      "net": 130235.99,
       "partial_wallets": [],
       "treasury_topups": 200000.0,
       "user_deposits": 5.0
     }
   },
-  "generated_at": "2026-12-12T17:14:58Z",
+  "generated_at": "2026-12-13T07:00:07Z",
   "large_moves": [
+    {
+      "amount": 68290.86,
+      "chain": "ethereum",
+      "classification": null,
+      "counterparty": "0xE43E22B178Ebe4c08BcAA8BD3F7E383FCb5c0F98",
+      "counterparty_label": null,
+      "direction": "out",
+      "method": "withdraw",
+      "t": "2026-12-12T17:14:59Z",
+      "tx": "0x8f7f2faae0203efdf9a757c654e06552b1b466e921bea62fa3a0cfe964046f79",
+      "tx_url": "https://eth.blockscout.com/tx/0x8f7f2faae0203efdf9a757c654e06552b1b466e921bea62fa3a0cfe964046f79",
+      "wallet_address": "0xE80F92077131b9890599E418AE323de71cE1C35a",
+      "wallet_id": "eth_deposit",
+      "wallet_role": "Current payout/deposit contract"
+    },
     {
       "amount": 3000000.0,
       "chain": "ethereum",
@@ -1638,21 +1655,6 @@
       "wallet_address": "0xE80F92077131b9890599E418AE323de71cE1C35a",
       "wallet_id": "eth_deposit",
       "wallet_role": "Current payout/deposit contract"
-    },
-    {
-      "amount": 23469.86,
-      "chain": "ethereum",
-      "classification": null,
-      "counterparty": "0x5c7BCd6E7De5423a257D81B442095A1a6ced35C5",
-      "counterparty_label": null,
-      "direction": "out",
-      "method": "0x0c9841a5",
-      "t": "2026-11-13T16:40:47Z",
-      "tx": "0x28636d4393fe874b0da106b46e8437fd24e6acd500775a37521b53ad5d40ac61",
-      "tx_url": "https://eth.blockscout.com/tx/0x28636d4393fe874b0da106b46e8437fd24e6acd500775a37521b53ad5d40ac61",
-      "wallet_address": "0xE80F92077131b9890599E418AE323de71cE1C35a",
-      "wallet_id": "eth_deposit",
-      "wallet_role": "Current payout/deposit contract"
     }
   ],
   "onchain": {
@@ -2440,17 +2442,12 @@
           "volume": 0.0
         },
         "90": {
-          "count": 3059,
+          "count": 3057,
           "daily": [
             {
-              "count": 1,
-              "date": "2026-09-13",
-              "volume": 206.22
-            },
-            {
-              "count": 6,
+              "count": 5,
               "date": "2026-09-14",
-              "volume": 1534.14
+              "volume": 811.35
             },
             {
               "count": 10,
@@ -2564,9 +2561,9 @@
             }
           ],
           "max": 62961.83,
-          "median": 99.09,
+          "median": 98.87,
           "unique_recipients": 1157,
-          "volume": 2015746.4
+          "volume": 2014817.39
         }
       }
     },
@@ -2632,7 +2629,7 @@
       "method": "withdraw / 0xbd69a7ae",
       "windows": {
         "30": {
-          "count": 8,
+          "count": 9,
           "daily": [
             {
               "count": 1,
@@ -2673,15 +2670,20 @@
               "count": 1,
               "date": "2026-12-09",
               "volume": 480.45
+            },
+            {
+              "count": 1,
+              "date": "2026-12-12",
+              "volume": 68290.86
             }
           ],
-          "max": 46493.22,
-          "median": 735.03,
-          "unique_recipients": 8,
-          "volume": 53185.51
+          "max": 68290.86,
+          "median": 989.61,
+          "unique_recipients": 9,
+          "volume": 121476.37
         },
         "7": {
-          "count": 4,
+          "count": 5,
           "daily": [
             {
               "count": 1,
@@ -2702,15 +2704,20 @@
               "count": 1,
               "date": "2026-12-09",
               "volume": 480.45
+            },
+            {
+              "count": 1,
+              "date": "2026-12-12",
+              "volume": 68290.86
             }
           ],
-          "max": 989.61,
-          "median": 243.27,
-          "unique_recipients": 4,
-          "volume": 1478.15
+          "max": 68290.86,
+          "median": 480.45,
+          "unique_recipients": 5,
+          "volume": 69769.01
         },
         "90": {
-          "count": 58,
+          "count": 59,
           "daily": [
             {
               "count": 1,
@@ -2866,12 +2873,17 @@
               "count": 1,
               "date": "2026-12-09",
               "volume": 480.45
+            },
+            {
+              "count": 1,
+              "date": "2026-12-12",
+              "volume": 68290.86
             }
           ],
-          "max": 46493.22,
-          "median": 511.44,
-          "unique_recipients": 27,
-          "volume": 164644.99
+          "max": 68290.86,
+          "median": 522.88,
+          "unique_recipients": 28,
+          "volume": 232935.85
         }
       }
     },
@@ -2944,7 +2956,7 @@
     "address": "0x919386306C47b2Fe1036e3B4F7C40D22D2461a23",
     "explorer": "https://explorer.zksync.io/tx/0x4688a22bb837dbf21058110b1db7ac857ec102dac7080912f0c4f3d8b67304e5",
     "note": "Newest transaction returned by the zkSync Era block explorer API (newest-first, page 1). router() on the Ethereum proxy 0xE80F92077131b9890599E418AE323de71cE1C35a returns this contract address.",
-    "queried_at": "2026-12-12T17:15:02Z",
+    "queried_at": "2026-12-13T07:00:11Z",
     "received_at": "2025-04-02T14:05:19.959Z",
     "source": "https://block-explorer-api.mainnet.zksync.io",
     "status": "verified",
