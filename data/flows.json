@@ -1,21 +1,13 @@
 {
   "charts": {
-    "as_of": "2026-12-13T22:46:48Z",
+    "as_of": "2026-12-14T10:16:37Z",
     "daily_flows": [
-      {
-        "date": "2026-11-13",
-        "deposits": 0.0,
-        "net": 150000.0,
-        "payout_count": 0,
-        "payouts": 0.0,
-        "topups": 150000.0
-      },
       {
         "date": "2026-11-14",
         "deposits": 0.0,
-        "net": -2300.0,
-        "payout_count": 1,
-        "payouts": 2300.0,
+        "net": 0.0,
+        "payout_count": 0,
+        "payouts": 0.0,
         "topups": 0.0
       },
       {
@@ -249,6 +241,14 @@
         "payout_count": 0,
         "payouts": 0.0,
         "topups": 0.0
+      },
+      {
+        "date": "2026-12-14",
+        "deposits": 0.0,
+        "net": 0.0,
+        "payout_count": 0,
+        "payouts": 0.0,
+        "topups": 0.0
       }
     ],
     "last_topup": {
@@ -273,9 +273,9 @@
         "volume": 2495.31
       },
       {
-        "count": 2,
+        "count": 1,
         "label": "$1k\u20135k",
-        "volume": 4886.18
+        "volume": 2586.18
       },
       {
         "count": 0,
@@ -307,7 +307,7 @@
         {
           "source": "Payout contracts",
           "target": "Recipients",
-          "value": 122173.66
+          "value": 119873.66
         }
       ],
       "window_days": 30
@@ -375,20 +375,20 @@
     },
     "bsc_contract": {
       "covered_from": "2026-09-21T21:10:12Z",
-      "high_block": 139188446,
-      "latest_block": 139188446,
+      "high_block": 139280289,
+      "latest_block": 139280289,
       "low_block": 123250759,
       "reached_cutoff": true,
-      "seconds": 54.5,
+      "seconds": 41.9,
       "source": "eth_getLogs"
     },
     "bsc_old": {
       "covered_from": "2026-09-21T21:25:29Z",
-      "high_block": 139188568,
-      "latest_block": 139188568,
+      "high_block": 139280382,
+      "latest_block": 139280382,
       "low_block": 123252797,
       "reached_cutoff": true,
-      "seconds": 32.4,
+      "seconds": 18.5,
       "source": "eth_getLogs"
     },
     "eth_deposit": {
@@ -439,10 +439,10 @@
     },
     "30": {
       "days": 30,
-      "filtered_outflows": 122173.66,
-      "net": 887830.77,
+      "filtered_outflows": 119873.66,
+      "net": 740130.77,
       "partial_wallets": [],
-      "treasury_topups": 1000000.0,
+      "treasury_topups": 850000.0,
       "user_deposits": 10004.43
     },
     "7": {
@@ -454,7 +454,7 @@
       "user_deposits": 5.0
     }
   },
-  "generated_at": "2026-12-13T22:46:48Z",
+  "generated_at": "2026-12-14T10:16:37Z",
   "large_moves": [
     {
       "amount": 68290.86,
@@ -1610,21 +1610,6 @@
       "wallet_address": "0xE80F92077131b9890599E418AE323de71cE1C35a",
       "wallet_id": "eth_deposit",
       "wallet_role": "Current payout/deposit contract"
-    },
-    {
-      "amount": 150000.0,
-      "chain": "ethereum",
-      "classification": null,
-      "counterparty": "0xCD531Ae9EFCCE479654c4926dec5F6209531Ca7b",
-      "counterparty_label": "Coinbase Prime 1",
-      "direction": "in",
-      "method": "0xa9059cbb",
-      "t": "2026-11-13T23:51:59Z",
-      "tx": "0x42be6a4ce589b2987b8c70ef1e877cd86b903c1f622d85e5f83cad84395923b7",
-      "tx_url": "https://eth.blockscout.com/tx/0x42be6a4ce589b2987b8c70ef1e877cd86b903c1f622d85e5f83cad84395923b7",
-      "wallet_address": "0xE80F92077131b9890599E418AE323de71cE1C35a",
-      "wallet_id": "eth_deposit",
-      "wallet_role": "Current payout/deposit contract"
     }
   ],
   "onchain": {
@@ -2412,17 +2397,12 @@
           "volume": 0.0
         },
         "90": {
-          "count": 3053,
+          "count": 3050,
           "daily": [
             {
-              "count": 1,
-              "date": "2026-09-14",
-              "volume": 24.08
-            },
-            {
-              "count": 10,
+              "count": 8,
               "date": "2026-09-15",
-              "volume": 1158.6
+              "volume": 804.9
             },
             {
               "count": 7,
@@ -2531,9 +2511,9 @@
             }
           ],
           "max": 62961.83,
-          "median": 99.09,
-          "unique_recipients": 1156,
-          "volume": 2014030.12
+          "median": 99.2,
+          "unique_recipients": 1153,
+          "volume": 2013652.34
         }
       }
     },
@@ -2599,13 +2579,8 @@
       "method": "withdraw / 0xbd69a7ae",
       "windows": {
         "30": {
-          "count": 9,
+          "count": 8,
           "daily": [
-            {
-              "count": 1,
-              "date": "2026-11-14",
-              "volume": 2300.0
-            },
             {
               "count": 1,
               "date": "2026-11-17",
@@ -2648,9 +2623,9 @@
             }
           ],
           "max": 68290.86,
-          "median": 989.61,
-          "unique_recipients": 9,
-          "volume": 121476.37
+          "median": 735.03,
+          "unique_recipients": 8,
+          "volume": 119176.37
         },
         "7": {
           "count": 4,
@@ -2682,12 +2657,12 @@
           "volume": 69767.01
         },
         "90": {
-          "count": 58,
+          "count": 54,
           "daily": [
             {
-              "count": 7,
+              "count": 3,
               "date": "2026-09-15",
-              "volume": 2147.32
+              "volume": 852.41
             },
             {
               "count": 4,
@@ -2841,9 +2816,9 @@
             }
           ],
           "max": 68290.86,
-          "median": 534.35,
+          "median": 549.7,
           "unique_recipients": 28,
-          "volume": 232635.85
+          "volume": 231340.94
         }
       }
     },
@@ -2916,7 +2891,7 @@
     "address": "0x919386306C47b2Fe1036e3B4F7C40D22D2461a23",
     "explorer": "https://explorer.zksync.io/tx/0x4688a22bb837dbf21058110b1db7ac857ec102dac7080912f0c4f3d8b67304e5",
     "note": "Newest transaction returned by the zkSync Era block explorer API (newest-first, page 1). router() on the Ethereum proxy 0xE80F92077131b9890599E418AE323de71cE1C35a returns this contract address.",
-    "queried_at": "2026-12-13T22:46:52Z",
+    "queried_at": "2026-12-14T10:16:43Z",
     "received_at": "2025-04-02T14:05:19.959Z",
     "source": "https://block-explorer-api.mainnet.zksync.io",
     "status": "verified",
