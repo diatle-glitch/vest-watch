@@ -1,15 +1,7 @@
 {
   "charts": {
-    "as_of": "2026-12-14T10:16:37Z",
+    "as_of": "2026-12-15T07:51:57Z",
     "daily_flows": [
-      {
-        "date": "2026-11-14",
-        "deposits": 0.0,
-        "net": 0.0,
-        "payout_count": 0,
-        "payouts": 0.0,
-        "topups": 0.0
-      },
       {
         "date": "2026-11-15",
         "deposits": 0.0,
@@ -249,6 +241,14 @@
         "payout_count": 0,
         "payouts": 0.0,
         "topups": 0.0
+      },
+      {
+        "date": "2026-12-15",
+        "deposits": 0.0,
+        "net": 0.0,
+        "payout_count": 0,
+        "payouts": 0.0,
+        "topups": 0.0
       }
     ],
     "last_topup": {
@@ -258,8 +258,8 @@
       "t": "2026-12-12T02:11:59Z"
     },
     "pace_7d": {
-      "per_day": 9966.72,
-      "volume": 69767.01
+      "per_day": 9825.34,
+      "volume": 68777.4
     },
     "payout_buckets": [
       {
@@ -297,12 +297,12 @@
         {
           "source": "Coinbase Prime",
           "target": "Treasury Safe",
-          "value": 24830000.0
+          "value": 23830000.0
         },
         {
           "source": "Treasury Safe",
           "target": "Payout contracts",
-          "value": 24830000.05
+          "value": 23830000.05
         },
         {
           "source": "Payout contracts",
@@ -375,20 +375,20 @@
     },
     "bsc_contract": {
       "covered_from": "2026-09-21T21:10:12Z",
-      "high_block": 139280289,
-      "latest_block": 139280289,
+      "high_block": 139452792,
+      "latest_block": 139452792,
       "low_block": 123250759,
       "reached_cutoff": true,
-      "seconds": 41.9,
+      "seconds": 66.5,
       "source": "eth_getLogs"
     },
     "bsc_old": {
       "covered_from": "2026-09-21T21:25:29Z",
-      "high_block": 139280382,
-      "latest_block": 139280382,
+      "high_block": 139452940,
+      "latest_block": 139452940,
       "low_block": 123252797,
       "reached_cutoff": true,
-      "seconds": 18.5,
+      "seconds": 43.7,
       "source": "eth_getLogs"
     },
     "eth_deposit": {
@@ -447,14 +447,14 @@
     },
     "7": {
       "days": 7,
-      "filtered_outflows": 69767.01,
-      "net": 130237.99,
+      "filtered_outflows": 68777.4,
+      "net": -68772.4,
       "partial_wallets": [],
-      "treasury_topups": 200000.0,
+      "treasury_topups": 0.0,
       "user_deposits": 5.0
     }
   },
-  "generated_at": "2026-12-14T10:16:37Z",
+  "generated_at": "2026-12-15T07:51:57Z",
   "large_moves": [
     {
       "amount": 68290.86,
@@ -1535,81 +1535,6 @@
       "wallet_address": "0xE80F92077131b9890599E418AE323de71cE1C35a",
       "wallet_id": "eth_deposit",
       "wallet_role": "Current payout/deposit contract"
-    },
-    {
-      "amount": 20002.01,
-      "chain": "ethereum",
-      "classification": null,
-      "counterparty": "0x5c7BCd6E7De5423a257D81B442095A1a6ced35C5",
-      "counterparty_label": null,
-      "direction": "out",
-      "method": "0x0c9841a5",
-      "t": "2026-11-15T02:42:35Z",
-      "tx": "0xd54939b24d2ebbd56d859b2d35e7b064116691112b8125c8dcc6c6080f2184f0",
-      "tx_url": "https://eth.blockscout.com/tx/0xd54939b24d2ebbd56d859b2d35e7b064116691112b8125c8dcc6c6080f2184f0",
-      "wallet_address": "0xE80F92077131b9890599E418AE323de71cE1C35a",
-      "wallet_id": "eth_deposit",
-      "wallet_role": "Current payout/deposit contract"
-    },
-    {
-      "amount": 1000000.0,
-      "chain": "ethereum",
-      "classification": null,
-      "counterparty": "0x1231DEB6f5749EF6cE6943a275A1D3E7486F4EaE",
-      "counterparty_label": "LI.FI diamond",
-      "direction": "out",
-      "method": "0x710a9f68",
-      "t": "2026-11-15T02:08:11Z",
-      "tx": "0x55affaca8c419071d5c187e6c008d175f73b8ff8ddfe6390bc013a1f7fb10c2a",
-      "tx_url": "https://eth.blockscout.com/tx/0x55affaca8c419071d5c187e6c008d175f73b8ff8ddfe6390bc013a1f7fb10c2a",
-      "wallet_address": "0x267EbfbcBb7020F200c2749Ee441E12574d60C6c",
-      "wallet_id": "treasury_safe_eth",
-      "wallet_role": "Treasury Safe"
-    },
-    {
-      "amount": 1000000.0,
-      "chain": "ethereum",
-      "classification": null,
-      "counterparty": "0xCD531Ae9EFCCE479654c4926dec5F6209531Ca7b",
-      "counterparty_label": "Coinbase Prime 1",
-      "direction": "in",
-      "method": "0xa9059cbb",
-      "t": "2026-11-15T01:32:35Z",
-      "tx": "0xc10e84195e676269ca4d094ca3836500ee852dcb6d5d3caa4bff3fb152484484",
-      "tx_url": "https://eth.blockscout.com/tx/0xc10e84195e676269ca4d094ca3836500ee852dcb6d5d3caa4bff3fb152484484",
-      "wallet_address": "0x267EbfbcBb7020F200c2749Ee441E12574d60C6c",
-      "wallet_id": "treasury_safe_eth",
-      "wallet_role": "Treasury Safe"
-    },
-    {
-      "amount": 30003.01,
-      "chain": "ethereum",
-      "classification": null,
-      "counterparty": "0x5c7BCd6E7De5423a257D81B442095A1a6ced35C5",
-      "counterparty_label": null,
-      "direction": "out",
-      "method": "processSending",
-      "t": "2026-11-14T23:04:47Z",
-      "tx": "0x832739d1e72850c796d30de52f045fa2183daa943392905dad5a35c76444a663",
-      "tx_url": "https://eth.blockscout.com/tx/0x832739d1e72850c796d30de52f045fa2183daa943392905dad5a35c76444a663",
-      "wallet_address": "0xE80F92077131b9890599E418AE323de71cE1C35a",
-      "wallet_id": "eth_deposit",
-      "wallet_role": "Current payout/deposit contract"
-    },
-    {
-      "amount": 10001.71,
-      "chain": "ethereum",
-      "classification": null,
-      "counterparty": "0x5c7BCd6E7De5423a257D81B442095A1a6ced35C5",
-      "counterparty_label": null,
-      "direction": "out",
-      "method": "0x0c9841a5",
-      "t": "2026-11-14T15:59:35Z",
-      "tx": "0x7cc25e8ebb5e35cfbdcd56985819f0459196adc75f187f99c125c8455b522ce1",
-      "tx_url": "https://eth.blockscout.com/tx/0x7cc25e8ebb5e35cfbdcd56985819f0459196adc75f187f99c125c8455b522ce1",
-      "wallet_address": "0xE80F92077131b9890599E418AE323de71cE1C35a",
-      "wallet_id": "eth_deposit",
-      "wallet_role": "Current payout/deposit contract"
     }
   ],
   "onchain": {
@@ -2176,36 +2101,6 @@
       "tx_url": "https://eth.blockscout.com/tx/0x1d4de41849a63d41f09a348f3022cf2bfdeb21e036a98087f140df6f0e2345f4",
       "wallet_id": "treasury_safe_eth",
       "wallet_role": "Treasury Safe"
-    },
-    {
-      "amount": 1000000.0,
-      "chain": "ethereum",
-      "counterparty": "0x1231DEB6f5749EF6cE6943a275A1D3E7486F4EaE",
-      "counterparty_label": "LI.FI diamond",
-      "direction": "out",
-      "inferred": false,
-      "kind": "safe_to_lifi",
-      "method": "0x710a9f68",
-      "t": "2026-11-15T02:08:11Z",
-      "tx": "0x55affaca8c419071d5c187e6c008d175f73b8ff8ddfe6390bc013a1f7fb10c2a",
-      "tx_url": "https://eth.blockscout.com/tx/0x55affaca8c419071d5c187e6c008d175f73b8ff8ddfe6390bc013a1f7fb10c2a",
-      "wallet_id": "treasury_safe_eth",
-      "wallet_role": "Treasury Safe"
-    },
-    {
-      "amount": 1000000.0,
-      "chain": "ethereum",
-      "counterparty": "0xCD531Ae9EFCCE479654c4926dec5F6209531Ca7b",
-      "counterparty_label": "Coinbase Prime 1",
-      "direction": "in",
-      "inferred": false,
-      "kind": "coinbase_prime_to_safe",
-      "method": "0xa9059cbb",
-      "t": "2026-11-15T01:32:35Z",
-      "tx": "0xc10e84195e676269ca4d094ca3836500ee852dcb6d5d3caa4bff3fb152484484",
-      "tx_url": "https://eth.blockscout.com/tx/0xc10e84195e676269ca4d094ca3836500ee852dcb6d5d3caa4bff3fb152484484",
-      "wallet_id": "treasury_safe_eth",
-      "wallet_role": "Treasury Safe"
     }
   ],
   "windows": {
@@ -2213,11 +2108,11 @@
       "amounts": {
         "bridge_to_contract": 0.0,
         "coinbase_hot_to_contract": 0.0,
-        "coinbase_prime_to_safe": 24830000.0,
+        "coinbase_prime_to_safe": 23830000.0,
         "inferred_lifi_to_contract": 0.0,
         "moved_to_custody": 0.0,
         "safe_to_contract": 0.0,
-        "safe_to_lifi": 24830000.05
+        "safe_to_lifi": 23830000.05
       },
       "by_chain": {
         "bridge_to_contract": {},
@@ -2231,11 +2126,11 @@
       "amounts": {
         "bridge_to_contract": 0.0,
         "coinbase_hot_to_contract": 0.0,
-        "coinbase_prime_to_safe": 7500000.0,
+        "coinbase_prime_to_safe": 4000000.0,
         "inferred_lifi_to_contract": 0.0,
         "moved_to_custody": 0.0,
         "safe_to_contract": 0.0,
-        "safe_to_lifi": 7500000.0
+        "safe_to_lifi": 4000000.0
       },
       "by_chain": {
         "bridge_to_contract": {},
@@ -2267,13 +2162,8 @@
           "volume": 0.0
         },
         "90": {
-          "count": 1005,
+          "count": 1004,
           "daily": [
-            {
-              "count": 1,
-              "date": "2026-09-15",
-              "volume": 80.4
-            },
             {
               "count": 3,
               "date": "2026-09-16",
@@ -2371,9 +2261,9 @@
             }
           ],
           "max": 51996.77,
-          "median": 101.85,
+          "median": 101.91,
           "unique_recipients": 440,
-          "volume": 831239.21
+          "volume": 831158.81
         }
       }
     },
@@ -2397,17 +2287,12 @@
           "volume": 0.0
         },
         "90": {
-          "count": 3050,
+          "count": 3041,
           "daily": [
             {
-              "count": 8,
-              "date": "2026-09-15",
-              "volume": 804.9
-            },
-            {
-              "count": 7,
+              "count": 6,
               "date": "2026-09-16",
-              "volume": 1140.49
+              "volume": 1124.7
             },
             {
               "count": 8,
@@ -2511,9 +2396,9 @@
             }
           ],
           "max": 62961.83,
-          "median": 99.2,
-          "unique_recipients": 1153,
-          "volume": 2013652.34
+          "median": 99.31,
+          "unique_recipients": 1151,
+          "volume": 2012831.65
         }
       }
     },
@@ -2628,13 +2513,8 @@
           "volume": 119176.37
         },
         "7": {
-          "count": 4,
+          "count": 3,
           "daily": [
-            {
-              "count": 1,
-              "date": "2026-12-07",
-              "volume": 989.61
-            },
             {
               "count": 1,
               "date": "2026-12-08",
@@ -2652,18 +2532,13 @@
             }
           ],
           "max": 68290.86,
-          "median": 735.03,
-          "unique_recipients": 4,
-          "volume": 69767.01
+          "median": 480.45,
+          "unique_recipients": 3,
+          "volume": 68777.4
         },
         "90": {
-          "count": 54,
+          "count": 51,
           "daily": [
-            {
-              "count": 3,
-              "date": "2026-09-15",
-              "volume": 852.41
-            },
             {
               "count": 4,
               "date": "2026-09-17",
@@ -2816,9 +2691,9 @@
             }
           ],
           "max": 68290.86,
-          "median": 549.7,
+          "median": 606.15,
           "unique_recipients": 28,
-          "volume": 231340.94
+          "volume": 230488.53
         }
       }
     },
@@ -2871,18 +2746,12 @@
           "volume": 0.0
         },
         "90": {
-          "count": 2,
-          "daily": [
-            {
-              "count": 2,
-              "date": "2026-09-15",
-              "volume": 474.06
-            }
-          ],
-          "max": 450.0,
-          "median": 237.03,
-          "unique_recipients": 2,
-          "volume": 474.06
+          "count": 0,
+          "daily": [],
+          "max": null,
+          "median": null,
+          "unique_recipients": 0,
+          "volume": 0.0
         }
       }
     }
@@ -2891,7 +2760,7 @@
     "address": "0x919386306C47b2Fe1036e3B4F7C40D22D2461a23",
     "explorer": "https://explorer.zksync.io/tx/0x4688a22bb837dbf21058110b1db7ac857ec102dac7080912f0c4f3d8b67304e5",
     "note": "Newest transaction returned by the zkSync Era block explorer API (newest-first, page 1). router() on the Ethereum proxy 0xE80F92077131b9890599E418AE323de71cE1C35a returns this contract address.",
-    "queried_at": "2026-12-14T10:16:43Z",
+    "queried_at": "2026-12-15T07:52:03Z",
     "received_at": "2025-04-02T14:05:19.959Z",
     "source": "https://block-explorer-api.mainnet.zksync.io",
     "status": "verified",
