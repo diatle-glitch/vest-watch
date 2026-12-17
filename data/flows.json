@@ -1,21 +1,13 @@
 {
   "charts": {
-    "as_of": "2026-12-16T22:36:24Z",
+    "as_of": "2026-12-17T02:52:31Z",
     "daily_flows": [
       {
-        "date": "2026-11-16",
+        "date": "2026-11-17",
         "deposits": 0.0,
         "net": 0.0,
         "payout_count": 0,
         "payouts": 0.0,
-        "topups": 0.0
-      },
-      {
-        "date": "2026-11-17",
-        "deposits": 0.0,
-        "net": -2586.18,
-        "payout_count": 1,
-        "payouts": 2586.18,
         "topups": 0.0
       },
       {
@@ -249,13 +241,21 @@
         "payout_count": 0,
         "payouts": 0.0,
         "topups": 0.0
+      },
+      {
+        "date": "2026-12-17",
+        "deposits": 0.0,
+        "net": 0.0,
+        "payout_count": 0,
+        "payouts": 0.0,
+        "topups": 0.0
       }
     ],
     "last_topup": {
       "amount": 2000000.0,
       "chain": "ethereum",
       "kind": "safe_to_lifi",
-      "t": "2026-12-15T23:36:47Z"
+      "t": "2026-12-17T02:50:47Z"
     },
     "pace_7d": {
       "per_day": 9755.84,
@@ -273,9 +273,9 @@
         "volume": 2495.31
       },
       {
-        "count": 1,
+        "count": 0,
         "label": "$1k\u20135k",
-        "volume": 2586.18
+        "volume": 0.0
       },
       {
         "count": 0,
@@ -297,17 +297,17 @@
         {
           "source": "Coinbase Prime",
           "target": "Treasury Safe",
-          "value": 24830000.0
+          "value": 26830000.0
         },
         {
           "source": "Treasury Safe",
           "target": "Payout contracts",
-          "value": 25830000.05
+          "value": 26830000.05
         },
         {
           "source": "Payout contracts",
           "target": "Recipients",
-          "value": 119873.66
+          "value": 117287.48
         }
       ],
       "window_days": 30
@@ -375,20 +375,20 @@
     },
     "bsc_contract": {
       "covered_from": "2026-09-21T21:10:12Z",
-      "high_block": 139762416,
-      "latest_block": 139762416,
+      "high_block": 139796553,
+      "latest_block": 139796553,
       "low_block": 123250759,
       "reached_cutoff": true,
-      "seconds": 97.3,
+      "seconds": 14.9,
       "source": "eth_getLogs"
     },
     "bsc_old": {
       "covered_from": "2026-09-21T21:25:29Z",
-      "high_block": 139762633,
-      "latest_block": 139762633,
+      "high_block": 139796587,
+      "latest_block": 139796587,
       "low_block": 123252797,
       "reached_cutoff": true,
-      "seconds": 34.6,
+      "seconds": 7.7,
       "source": "eth_getLogs"
     },
     "eth_deposit": {
@@ -439,8 +439,8 @@
     },
     "30": {
       "days": 30,
-      "filtered_outflows": 119873.66,
-      "net": 740130.77,
+      "filtered_outflows": 117287.48,
+      "net": 742716.95,
       "partial_wallets": [],
       "treasury_topups": 850000.0,
       "user_deposits": 10004.43
@@ -454,8 +454,38 @@
       "user_deposits": 0.0
     }
   },
-  "generated_at": "2026-12-16T22:36:24Z",
+  "generated_at": "2026-12-17T02:52:31Z",
   "large_moves": [
+    {
+      "amount": 2000000.0,
+      "chain": "ethereum",
+      "classification": null,
+      "counterparty": "0x1231DEB6f5749EF6cE6943a275A1D3E7486F4EaE",
+      "counterparty_label": "LI.FI diamond",
+      "direction": "out",
+      "method": "execute",
+      "t": "2026-12-17T02:50:47Z",
+      "tx": "0x9a2402dced541e249d44fe8d69df0c090e8e6740c46c561d19f566ebd6416372",
+      "tx_url": "https://eth.blockscout.com/tx/0x9a2402dced541e249d44fe8d69df0c090e8e6740c46c561d19f566ebd6416372",
+      "wallet_address": "0x267EbfbcBb7020F200c2749Ee441E12574d60C6c",
+      "wallet_id": "treasury_safe_eth",
+      "wallet_role": "Treasury Safe"
+    },
+    {
+      "amount": 2000000.0,
+      "chain": "ethereum",
+      "classification": null,
+      "counterparty": "0xCD531Ae9EFCCE479654c4926dec5F6209531Ca7b",
+      "counterparty_label": "Coinbase Prime 1",
+      "direction": "in",
+      "method": "transfer",
+      "t": "2026-12-17T02:25:59Z",
+      "tx": "0x61e1befed0efda85c8145e016a507e70fab794e2264e807f2139582a0a1388be",
+      "tx_url": "https://eth.blockscout.com/tx/0x61e1befed0efda85c8145e016a507e70fab794e2264e807f2139582a0a1388be",
+      "wallet_address": "0x267EbfbcBb7020F200c2749Ee441E12574d60C6c",
+      "wallet_id": "treasury_safe_eth",
+      "wallet_role": "Treasury Safe"
+    },
     {
       "amount": 2000000.0,
       "chain": "ethereum",
@@ -1505,21 +1535,6 @@
       "wallet_address": "0x267EbfbcBb7020F200c2749Ee441E12574d60C6c",
       "wallet_id": "treasury_safe_eth",
       "wallet_role": "Treasury Safe"
-    },
-    {
-      "amount": 1000000.0,
-      "chain": "ethereum",
-      "classification": null,
-      "counterparty": "0x1231DEB6f5749EF6cE6943a275A1D3E7486F4EaE",
-      "counterparty_label": "LI.FI diamond",
-      "direction": "out",
-      "method": "0x710a9f68",
-      "t": "2026-11-16T22:40:59Z",
-      "tx": "0x166baa534fd505232f4eeb172972f9a8ff345460180a9a9d738a51fb6d47c829",
-      "tx_url": "https://eth.blockscout.com/tx/0x166baa534fd505232f4eeb172972f9a8ff345460180a9a9d738a51fb6d47c829",
-      "wallet_address": "0x267EbfbcBb7020F200c2749Ee441E12574d60C6c",
-      "wallet_id": "treasury_safe_eth",
-      "wallet_role": "Treasury Safe"
     }
   ],
   "onchain": {
@@ -1577,6 +1592,36 @@
   },
   "schema_version": 1,
   "topups": [
+    {
+      "amount": 2000000.0,
+      "chain": "ethereum",
+      "counterparty": "0x1231DEB6f5749EF6cE6943a275A1D3E7486F4EaE",
+      "counterparty_label": "LI.FI diamond",
+      "direction": "out",
+      "inferred": false,
+      "kind": "safe_to_lifi",
+      "method": "execute",
+      "t": "2026-12-17T02:50:47Z",
+      "tx": "0x9a2402dced541e249d44fe8d69df0c090e8e6740c46c561d19f566ebd6416372",
+      "tx_url": "https://eth.blockscout.com/tx/0x9a2402dced541e249d44fe8d69df0c090e8e6740c46c561d19f566ebd6416372",
+      "wallet_id": "treasury_safe_eth",
+      "wallet_role": "Treasury Safe"
+    },
+    {
+      "amount": 2000000.0,
+      "chain": "ethereum",
+      "counterparty": "0xCD531Ae9EFCCE479654c4926dec5F6209531Ca7b",
+      "counterparty_label": "Coinbase Prime 1",
+      "direction": "in",
+      "inferred": false,
+      "kind": "coinbase_prime_to_safe",
+      "method": "transfer",
+      "t": "2026-12-17T02:25:59Z",
+      "tx": "0x61e1befed0efda85c8145e016a507e70fab794e2264e807f2139582a0a1388be",
+      "tx_url": "https://eth.blockscout.com/tx/0x61e1befed0efda85c8145e016a507e70fab794e2264e807f2139582a0a1388be",
+      "wallet_id": "treasury_safe_eth",
+      "wallet_role": "Treasury Safe"
+    },
     {
       "amount": 2000000.0,
       "chain": "ethereum",
@@ -2086,21 +2131,6 @@
       "tx_url": "https://eth.blockscout.com/tx/0x167e99093a6f19d4e24e9288f0a3a78daf08af5536837a431c39c0835bbb7810",
       "wallet_id": "treasury_safe_eth",
       "wallet_role": "Treasury Safe"
-    },
-    {
-      "amount": 1000000.0,
-      "chain": "ethereum",
-      "counterparty": "0x1231DEB6f5749EF6cE6943a275A1D3E7486F4EaE",
-      "counterparty_label": "LI.FI diamond",
-      "direction": "out",
-      "inferred": false,
-      "kind": "safe_to_lifi",
-      "method": "0x710a9f68",
-      "t": "2026-11-16T22:40:59Z",
-      "tx": "0x166baa534fd505232f4eeb172972f9a8ff345460180a9a9d738a51fb6d47c829",
-      "tx_url": "https://eth.blockscout.com/tx/0x166baa534fd505232f4eeb172972f9a8ff345460180a9a9d738a51fb6d47c829",
-      "wallet_id": "treasury_safe_eth",
-      "wallet_role": "Treasury Safe"
     }
   ],
   "windows": {
@@ -2108,11 +2138,11 @@
       "amounts": {
         "bridge_to_contract": 0.0,
         "coinbase_hot_to_contract": 0.0,
-        "coinbase_prime_to_safe": 24830000.0,
+        "coinbase_prime_to_safe": 26830000.0,
         "inferred_lifi_to_contract": 0.0,
         "moved_to_custody": 0.0,
         "safe_to_contract": 0.0,
-        "safe_to_lifi": 25830000.05
+        "safe_to_lifi": 26830000.05
       },
       "by_chain": {
         "bridge_to_contract": {},
@@ -2126,11 +2156,11 @@
       "amounts": {
         "bridge_to_contract": 0.0,
         "coinbase_hot_to_contract": 0.0,
-        "coinbase_prime_to_safe": 6000000.0,
+        "coinbase_prime_to_safe": 8000000.0,
         "inferred_lifi_to_contract": 0.0,
         "moved_to_custody": 0.0,
         "safe_to_contract": 0.0,
-        "safe_to_lifi": 6000000.0
+        "safe_to_lifi": 8000000.0
       },
       "by_chain": {
         "bridge_to_contract": {},
@@ -2277,13 +2307,8 @@
           "volume": 0.0
         },
         "90": {
-          "count": 3028,
+          "count": 3027,
           "daily": [
-            {
-              "count": 1,
-              "date": "2026-09-17",
-              "volume": 206.22
-            },
             {
               "count": 13,
               "date": "2026-09-18",
@@ -2381,9 +2406,9 @@
             }
           ],
           "max": 62961.83,
-          "median": 99.2,
+          "median": 99.09,
           "unique_recipients": 1147,
-          "volume": 2008738.51
+          "volume": 2008532.29
         }
       }
     },
@@ -2449,13 +2474,8 @@
       "method": "withdraw / 0xbd69a7ae",
       "windows": {
         "30": {
-          "count": 8,
+          "count": 7,
           "daily": [
-            {
-              "count": 1,
-              "date": "2026-11-17",
-              "volume": 2586.18
-            },
             {
               "count": 1,
               "date": "2026-11-24",
@@ -2493,9 +2513,9 @@
             }
           ],
           "max": 68290.86,
-          "median": 735.03,
-          "unique_recipients": 8,
-          "volume": 119176.37
+          "median": 480.45,
+          "unique_recipients": 7,
+          "volume": 116590.19
         },
         "7": {
           "count": 1,
@@ -2730,7 +2750,7 @@
     "address": "0x919386306C47b2Fe1036e3B4F7C40D22D2461a23",
     "explorer": "https://explorer.zksync.io/tx/0x4688a22bb837dbf21058110b1db7ac857ec102dac7080912f0c4f3d8b67304e5",
     "note": "Newest transaction returned by the zkSync Era block explorer API (newest-first, page 1). router() on the Ethereum proxy 0xE80F92077131b9890599E418AE323de71cE1C35a returns this contract address.",
-    "queried_at": "2026-12-16T22:36:29Z",
+    "queried_at": "2026-12-17T02:52:37Z",
     "received_at": "2025-04-02T14:05:19.959Z",
     "source": "https://block-explorer-api.mainnet.zksync.io",
     "status": "verified",
