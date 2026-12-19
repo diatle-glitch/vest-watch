@@ -2,23 +2,23 @@
   "checked_zero_usdc": [],
   "cursor_note": null,
   "errors": [
-    "treasury_safe_arb transfers: HTTP Error 403: Forbidden",
     "treasury_safe_base transfers: HTTP Error 403: Forbidden",
-    "safe2_eth transfers: HTTP Error 500: Internal Server Error",
+    "treasury_safe_arb transfers: HTTP Error 403: Forbidden",
     "base_contract transfers: HTTP Error 403: Forbidden",
     "arb_contract transfers: HTTP Error 403: Forbidden",
-    "base_e80f transfers: HTTP Error 403: Forbidden",
     "polygon_deposit transfers: HTTP Error 403: Forbidden",
+    "base_e80f transfers: HTTP Error 403: Forbidden",
     "arb_old transfers: HTTP Error 403: Forbidden",
-    "base_old transfers: HTTP Error 403: Forbidden"
+    "base_old transfers: HTTP Error 403: Forbidden",
+    "eth_deposit transfers: HTTP Error 500: Internal Server Error"
   ],
-  "generated_at": "2026-12-19T05:37:15Z",
+  "generated_at": "2026-12-19T11:03:42Z",
   "schema_version": 1,
   "totals": {
-    "change_24h": -371396.1,
-    "change_7d": -2634175.21,
+    "change_24h": -380286.1,
+    "change_7d": -2643065.21,
     "partial": false,
-    "usdc": 2504463.27,
+    "usdc": 2495573.27,
     "wallets_included": 14,
     "wallets_read_ok": 14
   },
@@ -110,8 +110,8 @@
       "address": "0x55133c825603E6A5b9E911ABAb23e75Dc3Bb07aF",
       "attribution": "observed",
       "chain": "base",
-      "change_24h": -1122915.03,
-      "change_7d": -4579131.92,
+      "change_24h": -1166625.74,
+      "change_7d": -4622842.63,
       "decimals": 6,
       "explorer": "https://base.blockscout.com/address/0x55133c825603E6A5b9E911ABAb23e75Dc3Bb07aF",
       "history_key": "base_contract",
@@ -124,14 +124,14 @@
       "stale": false,
       "token": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "token_symbol": "USDC",
-      "usdc": 326904.59
+      "usdc": 283193.88
     },
     {
       "address": "0xB2F86eAE1197032Fa85389cc6c0F3b06B58Dd1Ea",
       "attribution": "observed",
       "chain": "arbitrum",
-      "change_24h": 751518.93,
-      "change_7d": 2013417.32,
+      "change_24h": 786339.64,
+      "change_7d": 2048238.03,
       "decimals": 6,
       "explorer": "https://arbitrum.blockscout.com/address/0xB2F86eAE1197032Fa85389cc6c0F3b06B58Dd1Ea",
       "history_key": "arb_contract",
@@ -144,7 +144,7 @@
       "stale": false,
       "token": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
       "token_symbol": "USDC",
-      "usdc": 2076217.47
+      "usdc": 2111038.18
     },
     {
       "address": "0xE80F92077131b9890599E418AE323de71cE1C35a",
