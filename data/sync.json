@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T20:29:12Z",
+  "generated_at": "2026-12-19T20:42:06Z",
   "wallets": {
     "arb_contract": {
       "error": "HTTP Error 403: Forbidden",
@@ -50,8 +50,8 @@
     "bsc_old": {
       "covered_from": "2026-09-21T21:25:29Z",
       "error": "'NoneType' object is not subscriptable",
-      "high_block": 140321227,
-      "latest_block": 140321227,
+      "high_block": 140322946,
+      "latest_block": 140322946,
       "low_block": 123252797,
       "reached_cutoff": true,
       "resume": null,
