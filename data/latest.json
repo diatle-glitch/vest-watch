@@ -3,9 +3,9 @@
   "cursor_note": null,
   "errors": [
     "treasury_safe_base transfers: HTTP Error 403: Forbidden",
+    "treasury_safe_arb transfers: HTTP Error 403: Forbidden",
     "treasury_safe_eth transfers: HTTP Error 403: Forbidden",
     "safe2_eth transfers: HTTP Error 403: Forbidden",
-    "treasury_safe_arb transfers: HTTP Error 403: Forbidden",
     "base_contract transfers: HTTP Error 403: Forbidden",
     "arb_contract transfers: HTTP Error 403: Forbidden",
     "eth_deposit transfers: HTTP Error 403: Forbidden",
@@ -14,13 +14,13 @@
     "arb_old transfers: HTTP Error 403: Forbidden",
     "base_old transfers: HTTP Error 403: Forbidden"
   ],
-  "generated_at": "2026-12-20T12:48:51Z",
+  "generated_at": "2026-12-20T13:02:52Z",
   "schema_version": 1,
   "totals": {
-    "change_24h": -954066.76,
-    "change_7d": -4382603.71,
+    "change_24h": -960350.28,
+    "change_7d": -4388887.23,
     "partial": false,
-    "usdc": 1541506.51,
+    "usdc": 1535222.99,
     "wallets_included": 14,
     "wallets_read_ok": 14
   },
@@ -112,8 +112,8 @@
       "address": "0x55133c825603E6A5b9E911ABAb23e75Dc3Bb07aF",
       "attribution": "observed",
       "chain": "base",
-      "change_24h": 221973.38,
-      "change_7d": -3002392.02,
+      "change_24h": 216208.61,
+      "change_7d": -3008156.79,
       "decimals": 6,
       "explorer": "https://base.blockscout.com/address/0x55133c825603E6A5b9E911ABAb23e75Dc3Bb07aF",
       "history_key": "base_contract",
@@ -126,14 +126,14 @@
       "stale": false,
       "token": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "token_symbol": "USDC",
-      "usdc": 505167.26
+      "usdc": 499402.49
     },
     {
       "address": "0xB2F86eAE1197032Fa85389cc6c0F3b06B58Dd1Ea",
       "attribution": "observed",
       "chain": "arbitrum",
-      "change_24h": -1176040.14,
-      "change_7d": -1380211.69,
+      "change_24h": -1176558.89,
+      "change_7d": -1380730.44,
       "decimals": 6,
       "explorer": "https://arbitrum.blockscout.com/address/0xB2F86eAE1197032Fa85389cc6c0F3b06B58Dd1Ea",
       "history_key": "arb_contract",
@@ -146,7 +146,7 @@
       "stale": false,
       "token": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
       "token_symbol": "USDC",
-      "usdc": 934998.04
+      "usdc": 934479.29
     },
     {
       "address": "0xE80F92077131b9890599E418AE323de71cE1C35a",
