@@ -4,23 +4,23 @@
   "errors": [
     "treasury_safe_arb transfers: HTTP Error 403: Forbidden",
     "treasury_safe_eth transfers: HTTP Error 403: Forbidden",
-    "treasury_safe_base transfers: HTTP Error 403: Forbidden",
     "safe2_eth transfers: HTTP Error 403: Forbidden",
-    "arb_contract transfers: HTTP Error 403: Forbidden",
+    "treasury_safe_base transfers: HTTP Error 403: Forbidden",
     "base_contract transfers: HTTP Error 403: Forbidden",
     "eth_deposit transfers: HTTP Error 403: Forbidden",
+    "arb_contract transfers: HTTP Error 403: Forbidden",
     "polygon_deposit transfers: HTTP Error 403: Forbidden",
     "base_e80f transfers: HTTP Error 403: Forbidden",
     "arb_old transfers: HTTP Error 403: Forbidden",
     "base_old transfers: HTTP Error 403: Forbidden"
   ],
-  "generated_at": "2026-12-21T12:25:45Z",
+  "generated_at": "2026-12-21T12:38:34Z",
   "schema_version": 1,
   "totals": {
-    "change_24h": -839982.23,
-    "change_7d": -3614280.97,
+    "change_24h": -826464.82,
+    "change_7d": -3614413.01,
     "partial": false,
-    "usdc": 716475.98,
+    "usdc": 716343.94,
     "wallets_included": 14,
     "wallets_read_ok": 14
   },
@@ -112,7 +112,7 @@
       "address": "0x55133c825603E6A5b9E911ABAb23e75Dc3Bb07aF",
       "attribution": "observed",
       "chain": "base",
-      "change_24h": -293135.48,
+      "change_24h": -279507.12,
       "change_7d": -2405770.98,
       "decimals": 6,
       "explorer": "https://base.blockscout.com/address/0x55133c825603E6A5b9E911ABAb23e75Dc3Bb07aF",
@@ -132,8 +132,8 @@
       "address": "0xB2F86eAE1197032Fa85389cc6c0F3b06B58Dd1Ea",
       "attribution": "observed",
       "chain": "arbitrum",
-      "change_24h": -546846.75,
-      "change_7d": -1208509.99,
+      "change_24h": -546957.7,
+      "change_7d": -1208642.03,
       "decimals": 6,
       "explorer": "https://arbitrum.blockscout.com/address/0xB2F86eAE1197032Fa85389cc6c0F3b06B58Dd1Ea",
       "history_key": "arb_contract",
@@ -146,7 +146,7 @@
       "stale": false,
       "token": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
       "token_symbol": "USDC",
-      "usdc": 388406.87
+      "usdc": 388274.83
     },
     {
       "address": "0xE80F92077131b9890599E418AE323de71cE1C35a",
