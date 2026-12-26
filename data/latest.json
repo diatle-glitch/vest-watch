@@ -11,11 +11,11 @@
     "eth_deposit transfers: HTTP Error 403: Forbidden",
     "op_deposit transfers: HTTP Error 403: Forbidden",
     "base_e80f transfers: HTTP Error 403: Forbidden",
-    "polygon_deposit transfers: HTTP Error 403: Forbidden",
     "arb_old transfers: HTTP Error 403: Forbidden",
+    "polygon_deposit transfers: HTTP Error 403: Forbidden",
     "base_old transfers: HTTP Error 403: Forbidden"
   ],
-  "generated_at": "2026-12-26T07:03:08Z",
+  "generated_at": "2026-12-26T07:15:55Z",
   "schema_version": 1,
   "totals": {
     "change_24h": 448847.88,
