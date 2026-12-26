@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T09:24:02Z",
+  "generated_at": "2026-12-26T09:36:52Z",
   "wallets": {
     "arb_contract": {
       "error": "HTTP Error 403: Forbidden",
@@ -39,23 +39,23 @@
     "bsc_contract": {
       "covered_from": "2026-09-21T21:10:12Z",
       "error": "'NoneType' object is not subscriptable",
-      "high_block": 141575947,
-      "latest_block": 141575947,
+      "high_block": 141577658,
+      "latest_block": 141577658,
       "low_block": 123250759,
       "reached_cutoff": true,
       "resume": null,
-      "seconds": 1.1,
+      "seconds": 0.9,
       "source": "eth_getLogs"
     },
     "bsc_old": {
       "covered_from": "2026-09-21T21:25:29Z",
       "error": "'NoneType' object is not subscriptable",
-      "high_block": 141575950,
-      "latest_block": 141575950,
+      "high_block": 141577660,
+      "latest_block": 141577660,
       "low_block": 123252797,
       "reached_cutoff": true,
       "resume": null,
-      "seconds": 0.8,
+      "seconds": 0.7,
       "source": "eth_getLogs"
     },
     "eth_deposit": {
