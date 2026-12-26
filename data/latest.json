@@ -3,9 +3,9 @@
   "cursor_note": null,
   "errors": [
     "treasury_safe_eth transfers: HTTP Error 403: Forbidden",
-    "treasury_safe_arb transfers: HTTP Error 403: Forbidden",
-    "safe2_eth transfers: HTTP Error 403: Forbidden",
     "treasury_safe_base transfers: HTTP Error 403: Forbidden",
+    "safe2_eth transfers: HTTP Error 403: Forbidden",
+    "treasury_safe_arb transfers: HTTP Error 403: Forbidden",
     "base_contract transfers: HTTP Error 403: Forbidden",
     "arb_contract transfers: HTTP Error 403: Forbidden",
     "eth_deposit transfers: HTTP Error 403: Forbidden",
@@ -15,13 +15,13 @@
     "arb_old transfers: HTTP Error 403: Forbidden",
     "base_old transfers: HTTP Error 403: Forbidden"
   ],
-  "generated_at": "2026-12-26T13:39:31Z",
+  "generated_at": "2026-12-26T13:52:18Z",
   "schema_version": 1,
   "totals": {
-    "change_24h": 530698.35,
-    "change_7d": -1197104.06,
+    "change_24h": 531155.33,
+    "change_7d": -1196647.08,
     "partial": false,
-    "usdc": 1797469.21,
+    "usdc": 1797926.19,
     "wallets_included": 14,
     "wallets_read_ok": 14
   },
@@ -113,8 +113,8 @@
       "address": "0x55133c825603E6A5b9E911ABAb23e75Dc3Bb07aF",
       "attribution": "observed",
       "chain": "base",
-      "change_24h": -41438.48,
-      "change_7d": -45204.25,
+      "change_24h": -41196.5,
+      "change_7d": -44962.27,
       "decimals": 6,
       "explorer": "https://base.blockscout.com/address/0x55133c825603E6A5b9E911ABAb23e75Dc3Bb07aF",
       "history_key": "base_contract",
@@ -127,14 +127,14 @@
       "stale": false,
       "token": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "token_symbol": "USDC",
-      "usdc": 237989.63
+      "usdc": 238231.61
     },
     {
       "address": "0xB2F86eAE1197032Fa85389cc6c0F3b06B58Dd1Ea",
       "attribution": "observed",
       "chain": "arbitrum",
-      "change_24h": 572136.83,
-      "change_7d": -1151899.81,
+      "change_24h": 572351.83,
+      "change_7d": -1151684.81,
       "decimals": 6,
       "explorer": "https://arbitrum.blockscout.com/address/0xB2F86eAE1197032Fa85389cc6c0F3b06B58Dd1Ea",
       "history_key": "arb_contract",
@@ -147,7 +147,7 @@
       "stale": false,
       "token": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
       "token_symbol": "USDC",
-      "usdc": 959138.37
+      "usdc": 959353.37
     },
     {
       "address": "0xE80F92077131b9890599E418AE323de71cE1C35a",
