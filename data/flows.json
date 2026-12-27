@@ -1,6 +1,6 @@
 {
   "charts": {
-    "as_of": "2026-12-27T19:46:01Z",
+    "as_of": "2026-12-27T19:58:45Z",
     "daily_flows": [
       {
         "date": "2026-11-27",
@@ -302,7 +302,7 @@
         {
           "source": "Treasury Safe",
           "target": "Payout contracts",
-          "value": 21330000.0
+          "value": 19830000.0
         },
         {
           "source": "Payout contracts",
@@ -375,8 +375,8 @@
     },
     "bsc_contract": {
       "covered_from": "2026-09-21T21:10:12Z",
-      "high_block": 141850748,
-      "latest_block": 141850748,
+      "high_block": 141852446,
+      "latest_block": 141852446,
       "low_block": 123250759,
       "reached_cutoff": true,
       "seconds": 0.5,
@@ -384,8 +384,8 @@
     },
     "bsc_old": {
       "covered_from": "2026-09-21T21:25:29Z",
-      "high_block": 141850750,
-      "latest_block": 141850750,
+      "high_block": 141852448,
+      "latest_block": 141852448,
       "low_block": 123252797,
       "reached_cutoff": true,
       "seconds": 0.6,
@@ -446,7 +446,7 @@
       "user_deposits": 0.0
     }
   },
-  "generated_at": "2026-12-27T19:46:01Z",
+  "generated_at": "2026-12-27T19:58:45Z",
   "large_moves": [
     {
       "amount": 2000000.0,
@@ -1182,21 +1182,6 @@
       "wallet_address": "0xE80F92077131b9890599E418AE323de71cE1C35a",
       "wallet_id": "eth_deposit",
       "wallet_role": "Current payout/deposit contract"
-    },
-    {
-      "amount": 1500000.0,
-      "chain": "ethereum",
-      "classification": null,
-      "counterparty": "0x1231DEB6f5749EF6cE6943a275A1D3E7486F4EaE",
-      "counterparty_label": "LI.FI diamond",
-      "direction": "out",
-      "method": "0x710a9f68",
-      "t": "2026-11-27T19:53:47Z",
-      "tx": "0x153775e8b8baebd1112baef9162e02a144f35d81f83f64923c6e610ce0206ca8",
-      "tx_url": "https://eth.blockscout.com/tx/0x153775e8b8baebd1112baef9162e02a144f35d81f83f64923c6e610ce0206ca8",
-      "wallet_address": "0x267EbfbcBb7020F200c2749Ee441E12574d60C6c",
-      "wallet_id": "treasury_safe_eth",
-      "wallet_role": "Treasury Safe"
     }
   ],
   "onchain": {
@@ -1613,21 +1598,6 @@
       "tx_url": "https://eth.blockscout.com/tx/0xe8de33a79d2f8a53795ac73278bfc6243f46e1ba0c709195a9f7781c61e09bef",
       "wallet_id": "treasury_safe_eth",
       "wallet_role": "Treasury Safe"
-    },
-    {
-      "amount": 1500000.0,
-      "chain": "ethereum",
-      "counterparty": "0x1231DEB6f5749EF6cE6943a275A1D3E7486F4EaE",
-      "counterparty_label": "LI.FI diamond",
-      "direction": "out",
-      "inferred": false,
-      "kind": "safe_to_lifi",
-      "method": "0x710a9f68",
-      "t": "2026-11-27T19:53:47Z",
-      "tx": "0x153775e8b8baebd1112baef9162e02a144f35d81f83f64923c6e610ce0206ca8",
-      "tx_url": "https://eth.blockscout.com/tx/0x153775e8b8baebd1112baef9162e02a144f35d81f83f64923c6e610ce0206ca8",
-      "wallet_id": "treasury_safe_eth",
-      "wallet_role": "Treasury Safe"
     }
   ],
   "windows": {
@@ -1639,7 +1609,7 @@
         "inferred_lifi_to_contract": 0.0,
         "moved_to_custody": 0.0,
         "safe_to_contract": 0.0,
-        "safe_to_lifi": 21330000.0
+        "safe_to_lifi": 19830000.0
       },
       "by_chain": {
         "bridge_to_contract": {},
@@ -2096,7 +2066,7 @@
     "address": "0x919386306C47b2Fe1036e3B4F7C40D22D2461a23",
     "explorer": "https://explorer.zksync.io/tx/0x4688a22bb837dbf21058110b1db7ac857ec102dac7080912f0c4f3d8b67304e5",
     "note": "Newest transaction returned by the zkSync Era block explorer API (newest-first, page 1). router() on the Ethereum proxy 0xE80F92077131b9890599E418AE323de71cE1C35a returns this contract address.",
-    "queried_at": "2026-12-27T19:46:02Z",
+    "queried_at": "2026-12-27T19:58:46Z",
     "received_at": "2025-04-02T14:05:19.959Z",
     "source": "https://block-explorer-api.mainnet.zksync.io",
     "status": "verified",
