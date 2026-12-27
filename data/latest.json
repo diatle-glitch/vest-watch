@@ -3,25 +3,26 @@
   "cursor_note": null,
   "errors": [
     "treasury_safe_arb transfers: HTTP Error 403: Forbidden",
-    "safe2_eth transfers: HTTP Error 403: Forbidden",
     "treasury_safe_base transfers: HTTP Error 403: Forbidden",
     "treasury_safe_eth transfers: HTTP Error 403: Forbidden",
+    "safe2_eth transfers: HTTP Error 403: Forbidden",
     "base_contract transfers: HTTP Error 403: Forbidden",
-    "arb_contract transfers: HTTP Error 403: Forbidden",
     "eth_deposit transfers: HTTP Error 403: Forbidden",
+    "arb_contract transfers: HTTP Error 403: Forbidden",
     "op_deposit transfers: HTTP Error 403: Forbidden",
     "base_e80f transfers: HTTP Error 403: Forbidden",
-    "polygon_deposit transfers: HTTP Error 403: Forbidden",
     "arb_old transfers: HTTP Error 403: Forbidden",
-    "base_old transfers: HTTP Error 403: Forbidden"
+    "polygon_deposit transfers: HTTP Error 403: Forbidden",
+    "base_old transfers: HTTP Error 403: Forbidden",
+    "bsc_contract transfers: 'NoneType' object is not subscriptable"
   ],
-  "generated_at": "2026-12-27T02:54:33Z",
+  "generated_at": "2026-12-27T03:07:37Z",
   "schema_version": 1,
   "totals": {
-    "change_24h": -112868.09,
-    "change_7d": -657539.6,
+    "change_24h": -112848.58,
+    "change_7d": -657520.09,
     "partial": false,
-    "usdc": 1625777.42,
+    "usdc": 1625796.93,
     "wallets_included": 14,
     "wallets_read_ok": 14
   },
@@ -113,8 +114,8 @@
       "address": "0x55133c825603E6A5b9E911ABAb23e75Dc3Bb07aF",
       "attribution": "observed",
       "chain": "base",
-      "change_24h": 69654.89,
-      "change_7d": -396416.13,
+      "change_24h": 69674.4,
+      "change_7d": -396396.62,
       "decimals": 6,
       "explorer": "https://base.blockscout.com/address/0x55133c825603E6A5b9E911ABAb23e75Dc3Bb07aF",
       "history_key": "base_contract",
@@ -127,7 +128,7 @@
       "stale": false,
       "token": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "token_symbol": "USDC",
-      "usdc": 294632.88
+      "usdc": 294652.39
     },
     {
       "address": "0xB2F86eAE1197032Fa85389cc6c0F3b06B58Dd1Ea",
