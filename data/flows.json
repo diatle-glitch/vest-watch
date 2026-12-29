@@ -1,6 +1,6 @@
 {
   "charts": {
-    "as_of": "2026-12-29T03:26:51Z",
+    "as_of": "2026-12-29T03:39:37Z",
     "daily_flows": [
       {
         "date": "2026-11-29",
@@ -375,20 +375,20 @@
     },
     "bsc_contract": {
       "covered_from": "2026-09-21T21:10:12Z",
-      "high_block": 142103787,
-      "latest_block": 142103787,
+      "high_block": 142105485,
+      "latest_block": 142105485,
       "low_block": 123250759,
       "reached_cutoff": true,
-      "seconds": 0.9,
+      "seconds": 1.3,
       "source": "eth_getLogs"
     },
     "bsc_old": {
       "covered_from": "2026-09-21T21:25:29Z",
-      "high_block": 142103789,
-      "latest_block": 142103789,
+      "high_block": 142105488,
+      "latest_block": 142105488,
       "low_block": 123252797,
       "reached_cutoff": true,
-      "seconds": 0.7,
+      "seconds": 0.4,
       "source": "eth_getLogs"
     },
     "eth_deposit": {
@@ -446,7 +446,7 @@
       "user_deposits": 0.0
     }
   },
-  "generated_at": "2026-12-29T03:26:51Z",
+  "generated_at": "2026-12-29T03:39:37Z",
   "large_moves": [
     {
       "amount": 2000000.0,
@@ -1724,12 +1724,12 @@
           "volume": 0.0
         },
         "90": {
-          "count": 2464,
+          "count": 2461,
           "daily": [
             {
-              "count": 261,
+              "count": 258,
               "date": "2026-09-30",
-              "volume": 217921.71
+              "volume": 217878.81
             },
             {
               "count": 462,
@@ -1763,9 +1763,9 @@
             }
           ],
           "max": 24870.14,
-          "median": 99.92,
-          "unique_recipients": 1037,
-          "volume": 1540983.16
+          "median": 100.0,
+          "unique_recipients": 1036,
+          "volume": 1540940.26
         }
       }
     },
@@ -2046,7 +2046,7 @@
     "address": "0x919386306C47b2Fe1036e3B4F7C40D22D2461a23",
     "explorer": "https://explorer.zksync.io/tx/0x4688a22bb837dbf21058110b1db7ac857ec102dac7080912f0c4f3d8b67304e5",
     "note": "Newest transaction returned by the zkSync Era block explorer API (newest-first, page 1). router() on the Ethereum proxy 0xE80F92077131b9890599E418AE323de71cE1C35a returns this contract address.",
-    "queried_at": "2026-12-29T03:26:53Z",
+    "queried_at": "2026-12-29T03:39:38Z",
     "received_at": "2025-04-02T14:05:19.959Z",
     "source": "https://block-explorer-api.mainnet.zksync.io",
     "status": "verified",
