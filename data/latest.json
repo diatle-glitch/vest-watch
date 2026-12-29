@@ -4,8 +4,8 @@
   "errors": [
     "treasury_safe_arb transfers: HTTP Error 403: Forbidden",
     "safe2_eth transfers: HTTP Error 403: Forbidden",
-    "treasury_safe_base transfers: HTTP Error 403: Forbidden",
     "treasury_safe_eth transfers: HTTP Error 403: Forbidden",
+    "treasury_safe_base transfers: HTTP Error 403: Forbidden",
     "base_contract transfers: HTTP Error 403: Forbidden",
     "eth_deposit transfers: HTTP Error 403: Forbidden",
     "arb_contract transfers: HTTP Error 403: Forbidden",
@@ -15,13 +15,13 @@
     "polygon_deposit transfers: HTTP Error 403: Forbidden",
     "base_old transfers: HTTP Error 403: Forbidden"
   ],
-  "generated_at": "2026-12-29T22:03:42Z",
+  "generated_at": "2026-12-29T22:16:27Z",
   "schema_version": 1,
   "totals": {
-    "change_24h": -2410622.97,
-    "change_7d": -115409.14,
+    "change_24h": -2414592.4,
+    "change_7d": -117495.16,
     "partial": false,
-    "usdc": 1557203.41,
+    "usdc": 1553203.41,
     "wallets_included": 14,
     "wallets_read_ok": 14
   },
@@ -113,7 +113,7 @@
       "address": "0x55133c825603E6A5b9E911ABAb23e75Dc3Bb07aF",
       "attribution": "observed",
       "chain": "base",
-      "change_24h": -23904.08,
+      "change_24h": -23873.51,
       "change_7d": 29176.64,
       "decimals": 6,
       "explorer": "https://base.blockscout.com/address/0x55133c825603E6A5b9E911ABAb23e75Dc3Bb07aF",
@@ -133,8 +133,8 @@
       "address": "0xB2F86eAE1197032Fa85389cc6c0F3b06B58Dd1Ea",
       "attribution": "observed",
       "chain": "arbitrum",
-      "change_24h": -386718.89,
-      "change_7d": -144587.78,
+      "change_24h": -390718.89,
+      "change_7d": -146673.8,
       "decimals": 6,
       "explorer": "https://arbitrum.blockscout.com/address/0xB2F86eAE1197032Fa85389cc6c0F3b06B58Dd1Ea",
       "history_key": "arb_contract",
@@ -147,7 +147,7 @@
       "stale": false,
       "token": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
       "token_symbol": "USDC",
-      "usdc": 181732.81
+      "usdc": 177732.81
     },
     {
       "address": "0xE80F92077131b9890599E418AE323de71cE1C35a",
