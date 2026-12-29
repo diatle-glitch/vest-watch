@@ -2,26 +2,26 @@
   "checked_zero_usdc": [],
   "cursor_note": null,
   "errors": [
+    "treasury_safe_base transfers: HTTP Error 403: Forbidden",
     "treasury_safe_arb transfers: HTTP Error 403: Forbidden",
     "safe2_eth transfers: HTTP Error 403: Forbidden",
-    "treasury_safe_base transfers: HTTP Error 403: Forbidden",
     "treasury_safe_eth transfers: HTTP Error 403: Forbidden",
     "base_contract transfers: HTTP Error 403: Forbidden",
     "arb_contract transfers: HTTP Error 403: Forbidden",
     "eth_deposit transfers: HTTP Error 403: Forbidden",
     "op_deposit transfers: HTTP Error 403: Forbidden",
-    "polygon_deposit transfers: HTTP Error 403: Forbidden",
     "base_e80f transfers: HTTP Error 403: Forbidden",
     "arb_old transfers: HTTP Error 403: Forbidden",
+    "polygon_deposit transfers: HTTP Error 403: Forbidden",
     "base_old transfers: HTTP Error 403: Forbidden"
   ],
-  "generated_at": "2026-12-29T05:21:30Z",
+  "generated_at": "2026-12-29T05:34:14Z",
   "schema_version": 1,
   "totals": {
     "change_24h": -287263.31,
-    "change_7d": -1902370.22,
+    "change_7d": -1902422.46,
     "partial": false,
-    "usdc": 2789390.95,
+    "usdc": 1789390.95,
     "wallets_included": 14,
     "wallets_read_ok": 14
   },
@@ -87,7 +87,7 @@
       "stale": false,
       "token": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
       "token_symbol": "USDC",
-      "usdc": 1999000.0
+      "usdc": 999000.0
     },
     {
       "address": "0x0e66f5443Db92423b692866CFDd9D9F6AcDe8597",
@@ -114,7 +114,7 @@
       "attribution": "observed",
       "chain": "base",
       "change_24h": -901.1,
-      "change_7d": 87869.09,
+      "change_7d": 87816.85,
       "decimals": 6,
       "explorer": "https://base.blockscout.com/address/0x55133c825603E6A5b9E911ABAb23e75Dc3Bb07aF",
       "history_key": "base_contract",
