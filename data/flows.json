@@ -1,6 +1,6 @@
 {
   "charts": {
-    "as_of": "2026-12-30T18:36:15Z",
+    "as_of": "2026-12-30T18:49:04Z",
     "daily_flows": [
       {
         "date": "2026-11-30",
@@ -375,20 +375,20 @@
     },
     "bsc_contract": {
       "covered_from": "2026-09-21T21:10:12Z",
-      "high_block": 142416833,
-      "latest_block": 142416833,
+      "high_block": 142418544,
+      "latest_block": 142418544,
       "low_block": 123250759,
       "reached_cutoff": true,
-      "seconds": 1.7,
+      "seconds": 0.8,
       "source": "eth_getLogs"
     },
     "bsc_old": {
       "covered_from": "2026-09-21T21:25:29Z",
-      "high_block": 142416837,
-      "latest_block": 142416837,
+      "high_block": 142418546,
+      "latest_block": 142418546,
       "low_block": 123252797,
       "reached_cutoff": true,
-      "seconds": 5.4,
+      "seconds": 0.6,
       "source": "eth_getLogs"
     },
     "eth_deposit": {
@@ -446,7 +446,7 @@
       "user_deposits": 0.0
     }
   },
-  "generated_at": "2026-12-30T18:36:15Z",
+  "generated_at": "2026-12-30T18:49:04Z",
   "large_moves": [
     {
       "amount": 2000000.0,
@@ -1554,12 +1554,12 @@
           "volume": 0.0
         },
         "90": {
-          "count": 610,
+          "count": 607,
           "daily": [
             {
-              "count": 53,
+              "count": 50,
               "date": "2026-10-01",
-              "volume": 76819.41
+              "volume": 75410.52
             },
             {
               "count": 213,
@@ -1588,9 +1588,9 @@
             }
           ],
           "max": 35189.0,
-          "median": 101.91,
-          "unique_recipients": 305,
-          "volume": 492462.84
+          "median": 101.85,
+          "unique_recipients": 304,
+          "volume": 491053.95
         }
       }
     },
@@ -1614,12 +1614,12 @@
           "volume": 0.0
         },
         "90": {
-          "count": 1873,
+          "count": 1866,
           "daily": [
             {
-              "count": 132,
+              "count": 125,
               "date": "2026-10-01",
-              "volume": 62420.14
+              "volume": 59805.54
             },
             {
               "count": 671,
@@ -1648,9 +1648,9 @@
             }
           ],
           "max": 24870.14,
-          "median": 98.63,
-          "unique_recipients": 857,
-          "volume": 1158315.75
+          "median": 98.54,
+          "unique_recipients": 855,
+          "volume": 1155701.15
         }
       }
     },
@@ -1926,7 +1926,7 @@
     "address": "0x919386306C47b2Fe1036e3B4F7C40D22D2461a23",
     "explorer": "https://explorer.zksync.io/tx/0x4688a22bb837dbf21058110b1db7ac857ec102dac7080912f0c4f3d8b67304e5",
     "note": "Newest transaction returned by the zkSync Era block explorer API (newest-first, page 1). router() on the Ethereum proxy 0xE80F92077131b9890599E418AE323de71cE1C35a returns this contract address.",
-    "queried_at": "2026-12-30T18:36:16Z",
+    "queried_at": "2026-12-30T18:49:06Z",
     "received_at": "2025-04-02T14:05:19.959Z",
     "source": "https://block-explorer-api.mainnet.zksync.io",
     "status": "verified",
