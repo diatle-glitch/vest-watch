@@ -1,6 +1,6 @@
 {
   "charts": {
-    "as_of": "2026-12-30T02:32:46Z",
+    "as_of": "2026-12-30T02:45:30Z",
     "daily_flows": [
       {
         "date": "2026-11-30",
@@ -375,8 +375,8 @@
     },
     "bsc_contract": {
       "covered_from": "2026-09-21T21:10:12Z",
-      "high_block": 142288434,
-      "latest_block": 142288434,
+      "high_block": 142290130,
+      "latest_block": 142290130,
       "low_block": 123250759,
       "reached_cutoff": true,
       "seconds": 0.7,
@@ -384,8 +384,8 @@
     },
     "bsc_old": {
       "covered_from": "2026-09-21T21:25:29Z",
-      "high_block": 142288436,
-      "latest_block": 142288436,
+      "high_block": 142290132,
+      "latest_block": 142290132,
       "low_block": 123252797,
       "reached_cutoff": true,
       "seconds": 0.6,
@@ -446,7 +446,7 @@
       "user_deposits": 0.0
     }
   },
-  "generated_at": "2026-12-30T02:32:46Z",
+  "generated_at": "2026-12-30T02:45:30Z",
   "large_moves": [
     {
       "amount": 2000000.0,
@@ -1704,12 +1704,12 @@
           "volume": 0.0
         },
         "90": {
-          "count": 2187,
+          "count": 2185,
           "daily": [
             {
-              "count": 446,
+              "count": 444,
               "date": "2026-10-01",
-              "volume": 224910.52
+              "volume": 224812.6
             },
             {
               "count": 671,
@@ -1739,8 +1739,8 @@
           ],
           "max": 24870.14,
           "median": 100.0,
-          "unique_recipients": 954,
-          "volume": 1320806.13
+          "unique_recipients": 953,
+          "volume": 1320708.21
         }
       }
     },
@@ -2016,7 +2016,7 @@
     "address": "0x919386306C47b2Fe1036e3B4F7C40D22D2461a23",
     "explorer": "https://explorer.zksync.io/tx/0x4688a22bb837dbf21058110b1db7ac857ec102dac7080912f0c4f3d8b67304e5",
     "note": "Newest transaction returned by the zkSync Era block explorer API (newest-first, page 1). router() on the Ethereum proxy 0xE80F92077131b9890599E418AE323de71cE1C35a returns this contract address.",
-    "queried_at": "2026-12-30T02:32:47Z",
+    "queried_at": "2026-12-30T02:45:31Z",
     "received_at": "2025-04-02T14:05:19.959Z",
     "source": "https://block-explorer-api.mainnet.zksync.io",
     "status": "verified",
