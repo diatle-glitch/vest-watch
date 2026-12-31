@@ -3,25 +3,25 @@
   "cursor_note": null,
   "errors": [
     "safe2_eth transfers: HTTP Error 403: Forbidden",
-    "treasury_safe_base transfers: HTTP Error 403: Forbidden",
-    "treasury_safe_eth transfers: HTTP Error 403: Forbidden",
     "treasury_safe_arb transfers: HTTP Error 403: Forbidden",
-    "base_contract transfers: HTTP Error 403: Forbidden",
+    "treasury_safe_eth transfers: HTTP Error 403: Forbidden",
+    "treasury_safe_base transfers: HTTP Error 403: Forbidden",
     "arb_contract transfers: HTTP Error 403: Forbidden",
     "eth_deposit transfers: HTTP Error 403: Forbidden",
+    "base_contract transfers: HTTP Error 403: Forbidden",
     "op_deposit transfers: HTTP Error 403: Forbidden",
+    "arb_old transfers: HTTP Error 403: Forbidden",
     "base_e80f transfers: HTTP Error 403: Forbidden",
     "polygon_deposit transfers: HTTP Error 403: Forbidden",
-    "arb_old transfers: HTTP Error 403: Forbidden",
     "base_old transfers: HTTP Error 403: Forbidden"
   ],
-  "generated_at": "2026-12-31T07:01:07Z",
+  "generated_at": "2026-12-31T07:14:14Z",
   "schema_version": 1,
   "totals": {
-    "change_24h": -179350.25,
-    "change_7d": -23967.48,
+    "change_24h": -179474.62,
+    "change_7d": -24091.85,
     "partial": false,
-    "usdc": 1131123.61,
+    "usdc": 1130999.24,
     "wallets_included": 14,
     "wallets_read_ok": 14
   },
@@ -133,8 +133,8 @@
       "address": "0xB2F86eAE1197032Fa85389cc6c0F3b06B58Dd1Ea",
       "attribution": "observed",
       "chain": "arbitrum",
-      "change_24h": -152146.2,
-      "change_7d": -5689.73,
+      "change_24h": -152270.57,
+      "change_7d": -5814.1,
       "decimals": 6,
       "explorer": "https://arbitrum.blockscout.com/address/0xB2F86eAE1197032Fa85389cc6c0F3b06B58Dd1Ea",
       "history_key": "arb_contract",
@@ -147,7 +147,7 @@
       "stale": false,
       "token": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
       "token_symbol": "USDC",
-      "usdc": 272983.73
+      "usdc": 272859.36
     },
     {
       "address": "0xE80F92077131b9890599E418AE323de71cE1C35a",
