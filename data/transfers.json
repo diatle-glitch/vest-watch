@@ -1,183 +1,7 @@
 {
-  "count": 5967,
-  "generated_at": "2026-12-31T21:29:39Z",
+  "count": 5951,
+  "generated_at": "2027-01-01T01:53:05Z",
   "items": [
-    {
-      "a": 1046.76,
-      "c": "ethereum",
-      "d": "out",
-      "h": "0x2cd4b85cfec6aad683927c22f51e5acc875482754b6dd27ef497809fa4af0ac8",
-      "i": 419,
-      "m": "0x0c9841a5",
-      "p": "0x5c7BCd6E7De5423a257D81B442095A1a6ced35C5",
-      "t": "2026-09-02T21:58:47Z",
-      "w": "eth_deposit"
-    },
-    {
-      "a": 1046.65,
-      "c": "base",
-      "d": "in",
-      "h": "0x9bdb753969b854caaf851cf9e896704de16801100dfd399f71bb44ec191675ee",
-      "i": 350,
-      "m": "0xdeff4b24",
-      "p": "0x394311A6Aaa0D8E3411D8b62DE4578D41322d1bD",
-      "t": "2026-09-02T21:59:03Z",
-      "w": "base_old"
-    },
-    {
-      "a": 1546.65,
-      "c": "base",
-      "d": "out",
-      "h": "0x44cc43e87b941469ae7863779552f301cbd4d71f6720dd73b98aee4acdf2d768",
-      "i": 280,
-      "m": "0xbd69a7ae",
-      "p": "0xB63d07f6EB2aCa652e064D4F061e8d499632EFD9",
-      "t": "2026-09-02T21:59:07Z",
-      "w": "base_old"
-    },
-    {
-      "a": 15000.0,
-      "c": "arbitrum",
-      "d": "in",
-      "h": "0x00ffc29677ae84d1e9b99ea6436692aaf59642a2f8205d77c73e696f52e721f4",
-      "i": 8,
-      "m": "0xa9059cbb",
-      "p": "0xA7cc9142e8A700b808291c2D66AFF3002DC75445",
-      "t": "2026-09-02T22:03:18Z",
-      "w": "arb_old"
-    },
-    {
-      "a": 39.67,
-      "c": "ethereum",
-      "d": "out",
-      "h": "0x5cc9da65df60a5dc329db74f1b28fd98312e0433629451881a8460eb32012b28",
-      "i": 651,
-      "m": "0x0c9841a5",
-      "p": "0x5c7BCd6E7De5423a257D81B442095A1a6ced35C5",
-      "t": "2026-09-02T22:55:59Z",
-      "w": "eth_deposit"
-    },
-    {
-      "a": 39.66,
-      "c": "base",
-      "d": "in",
-      "h": "0xc652cce5adf0a4d974adeaa1f3535657d5090a3b36501cd38be57977e8f47a08",
-      "i": 4,
-      "m": "0xdeff4b24",
-      "p": "0xd0588c940BdbfCfb5f3e8e3C843Ed1462D9f828E",
-      "t": "2026-09-02T22:56:03Z",
-      "w": "base_old"
-    },
-    {
-      "a": 39.66,
-      "c": "base",
-      "d": "out",
-      "h": "0x9026566eb5eaf202163d90b7f127741f19151568df4f63e8c0035b13afa6a03b",
-      "i": 430,
-      "m": "0xbd69a7ae",
-      "p": "0x6837E1E4c03d178DE8f4A0CE222Eadd525d4A9b9",
-      "t": "2026-09-02T22:56:09Z",
-      "w": "base_old"
-    },
-    {
-      "a": 2000.0,
-      "c": "ethereum",
-      "d": "out",
-      "h": "0x7989b78ce00664f857b9855adcf4ffa494b5b9d0d6376df301a3afef38db6655",
-      "i": 497,
-      "m": "0x6a761202",
-      "p": "0x9dBAeaF477E7F02e80Fb56C3594Bc22B27417254",
-      "t": "2026-09-02T23:14:11Z",
-      "w": "treasury_safe_eth"
-    },
-    {
-      "a": 708.17,
-      "c": "ethereum",
-      "d": "out",
-      "h": "0x3f17659373083cbeded3bc10d86b8b9f0532a3d1cb384f3a2a887609302944f8",
-      "i": 322,
-      "m": "0x6a761202",
-      "p": "0x34116F22290ACDd4FAd23613480544C59eE6FE11",
-      "t": "2026-09-02T23:14:35Z",
-      "w": "treasury_safe_eth"
-    },
-    {
-      "a": 1500.0,
-      "c": "base",
-      "d": "out",
-      "h": "0x1482b50373b42efe3495f5229f69ba3edb7a648c648bba58e2334660180d0bc3",
-      "i": 287,
-      "m": "0x6a761202",
-      "p": "0xeB9101E9265C739eF9F50b6D385A1b6a53Cf2F07",
-      "t": "2026-09-02T23:15:21Z",
-      "w": "treasury_safe_base"
-    },
-    {
-      "a": 0.0,
-      "c": "base",
-      "d": "in",
-      "h": "0xd231763c880ef39c191a94dd836385e770c586439ed2a1aa8f64ff038fc4a3c5",
-      "i": 385,
-      "m": "0xa9059cbb",
-      "p": "0xeB91466B5a0125Cd6948e1FfB16cB7071A7F5F07",
-      "t": "2026-09-02T23:25:17Z",
-      "w": "treasury_safe_base"
-    },
-    {
-      "a": 3000.0,
-      "c": "arbitrum",
-      "d": "out",
-      "h": "0x30a62da661fdae05f2a8cb98e8c7a97341031a65c0aad0d26b3a7d295361b711",
-      "i": 3,
-      "m": "0xbd69a7ae",
-      "p": "0xc560FFB3e9Bf1d6D16Eeaf2853f1b559a0BD0dB1",
-      "t": "2026-09-02T23:30:15Z",
-      "w": "arb_old"
-    },
-    {
-      "a": 18.55,
-      "c": "ethereum",
-      "d": "out",
-      "h": "0xa30b13e90a1e22e1c5d87a7778af01d04bd138d33ecb3bf8920e389a27d9cd42",
-      "i": 343,
-      "m": "0x0c9841a5",
-      "p": "0x5c7BCd6E7De5423a257D81B442095A1a6ced35C5",
-      "t": "2026-09-03T01:10:35Z",
-      "w": "eth_deposit"
-    },
-    {
-      "a": 18.54,
-      "c": "base",
-      "d": "in",
-      "h": "0x87b1a1b6647c8c272a74a79d43397ad3c8b03c7f3addd3a18d27660119a582c3",
-      "i": 1300,
-      "m": "0x260595cf",
-      "p": "0xFD03AbCAdaF3F930fA4E37Eb2f6ea3A44a41b7F0",
-      "t": "2026-09-03T01:10:37Z",
-      "w": "base_old"
-    },
-    {
-      "a": 18.54,
-      "c": "base",
-      "d": "out",
-      "h": "0x353fdcf84b8d1fff3807ca69b6d89a9743938c87e1093b9479dd54c333e72c7c",
-      "i": 376,
-      "m": "0xbd69a7ae",
-      "p": "0x6837E1E4c03d178DE8f4A0CE222Eadd525d4A9b9",
-      "t": "2026-09-03T01:10:41Z",
-      "w": "base_old"
-    },
-    {
-      "a": 2000.0,
-      "c": "arbitrum",
-      "d": "out",
-      "h": "0xe4ab7d999d8ff9d0ba35ff1316be87e50d2221897b5822c1ad98841fe69ba3c1",
-      "i": 4,
-      "m": "0xbd69a7ae",
-      "p": "0x05E6FFff89d05b7eD820DFedB665e430252c8132",
-      "t": "2026-09-03T01:34:51Z",
-      "w": "arb_old"
-    },
     {
       "a": 4.42,
       "c": "base",
@@ -753,14 +577,14 @@
     {
       "a": 50000.0,
       "c": "ethereum",
-      "d": "in",
+      "d": "out",
       "h": "0x074e4333e589cf6347bc06645323b6d3d53a63d0ce1d18b65e7095f1012e9bbb",
       "i": 166,
       "m": "0x6a761202",
       "mirrored": true,
-      "p": "0x267EbfbcBb7020F200c2749Ee441E12574d60C6c",
+      "p": "0xE80F92077131b9890599E418AE323de71cE1C35a",
       "t": "2026-09-03T20:54:47Z",
-      "w": "eth_deposit"
+      "w": "treasury_safe_eth"
     },
     {
       "a": 10000.0,
@@ -897,26 +721,26 @@
     {
       "a": 10000.0,
       "c": "base",
-      "d": "in",
+      "d": "out",
       "h": "0x28add7175e6ab38b88262c897c76f50ac5deae8cb322f098f3d48ac6d7e846d0",
       "i": 103,
       "m": "0x6a761202",
       "mirrored": true,
-      "p": "0x267EbfbcBb7020F200c2749Ee441E12574d60C6c",
+      "p": "0x55133c825603E6A5b9E911ABAb23e75Dc3Bb07aF",
       "t": "2026-09-03T21:49:35Z",
-      "w": "base_contract"
+      "w": "treasury_safe_base"
     },
     {
       "a": 10000.0,
       "c": "arbitrum",
-      "d": "in",
+      "d": "out",
       "h": "0x32a7d71672e2dfd396f8e796a360d46942a313f1534216be0580d5dfc189f239",
       "i": 1,
       "m": "0x6a761202",
       "mirrored": true,
-      "p": "0x267EbfbcBb7020F200c2749Ee441E12574d60C6c",
+      "p": "0xB2F86eAE1197032Fa85389cc6c0F3b06B58Dd1Ea",
       "t": "2026-09-03T21:50:12Z",
-      "w": "arb_contract"
+      "w": "treasury_safe_arb"
     },
     {
       "a": 0.0,
@@ -2549,14 +2373,14 @@
     {
       "a": 20000.0,
       "c": "base",
-      "d": "in",
+      "d": "out",
       "h": "0x1135962c0aeca0dab7a7e39dc46fb6bc98ed95af8b9f442158e787cd737fb31b",
       "i": 250,
       "m": "0x6a761202",
       "mirrored": true,
-      "p": "0x267EbfbcBb7020F200c2749Ee441E12574d60C6c",
+      "p": "0x55133c825603E6A5b9E911ABAb23e75Dc3Bb07aF",
       "t": "2026-09-07T21:57:49Z",
-      "w": "base_contract"
+      "w": "treasury_safe_base"
     },
     {
       "a": 0.0,
@@ -9975,26 +9799,26 @@
     {
       "a": 20000.0,
       "c": "base",
-      "d": "in",
+      "d": "out",
       "h": "0x4e77094bff26322be3b64a9745a647432b435d1cda74cbfd0fe8db40bb73bc51",
       "i": 597,
       "m": "0x6a761202",
       "mirrored": true,
-      "p": "0x267EbfbcBb7020F200c2749Ee441E12574d60C6c",
+      "p": "0x55133c825603E6A5b9E911ABAb23e75Dc3Bb07aF",
       "t": "2026-09-18T19:54:55Z",
-      "w": "base_contract"
+      "w": "treasury_safe_base"
     },
     {
       "a": 30000.0,
       "c": "base",
-      "d": "in",
+      "d": "out",
       "h": "0x82676ea2315b306fb92f2d4df0365f3b43146373e33b643dc8fe88fd1084687f",
       "i": 66,
       "m": "0x6a761202",
       "mirrored": true,
-      "p": "0x267EbfbcBb7020F200c2749Ee441E12574d60C6c",
+      "p": "0x55133c825603E6A5b9E911ABAb23e75Dc3Bb07aF",
       "t": "2026-09-18T19:55:47Z",
-      "w": "base_contract"
+      "w": "treasury_safe_base"
     },
     {
       "a": 0.0,
@@ -12089,14 +11913,14 @@
     {
       "a": 30000.0,
       "c": "base",
-      "d": "in",
+      "d": "out",
       "h": "0xc8d55931beb20487b7c7c3a43154c2f99cd394bcb01d02f829724d8a304ea679",
       "i": 603,
       "m": "0x6a761202",
       "mirrored": true,
-      "p": "0x267EbfbcBb7020F200c2749Ee441E12574d60C6c",
+      "p": "0x55133c825603E6A5b9E911ABAb23e75Dc3Bb07aF",
       "t": "2026-09-21T23:00:23Z",
-      "w": "base_contract"
+      "w": "treasury_safe_base"
     },
     {
       "a": 0.0,
@@ -13212,14 +13036,14 @@
     {
       "a": 10.0,
       "c": "ethereum",
-      "d": "out",
+      "d": "in",
       "h": "0x2588b0f300e6a5f6509ae97f2a4225592f27a080260c579229ae490a17dfe645",
       "i": 278,
       "m": "0x6a761202",
       "mirrored": true,
-      "p": "0x0e66f5443Db92423b692866CFDd9D9F6AcDe8597",
+      "p": "0x267EbfbcBb7020F200c2749Ee441E12574d60C6c",
       "t": "2026-09-22T22:27:23Z",
-      "w": "treasury_safe_eth"
+      "w": "safe2_eth"
     },
     {
       "a": 0.0,
@@ -13235,14 +13059,14 @@
     {
       "a": 100000.0,
       "c": "ethereum",
-      "d": "in",
+      "d": "out",
       "h": "0x0c87e17ebd6390aa655785b537bb0c2d26d9a746df66d8bf69dd42068446ba2a",
       "i": 1368,
       "m": "0x6a761202",
       "mirrored": true,
-      "p": "0x267EbfbcBb7020F200c2749Ee441E12574d60C6c",
+      "p": "0xE80F92077131b9890599E418AE323de71cE1C35a",
       "t": "2026-09-22T22:35:35Z",
-      "w": "eth_deposit"
+      "w": "treasury_safe_eth"
     },
     {
       "a": 5.0,
@@ -13280,14 +13104,14 @@
     {
       "a": 499990.0,
       "c": "ethereum",
-      "d": "out",
+      "d": "in",
       "h": "0xb01ab5d44d6e110e5e346fa6b4d8e46f8c99af0ceb0e3ba6071f02ae396ab728",
       "i": 925,
       "m": "0x6a761202",
       "mirrored": true,
-      "p": "0x0e66f5443Db92423b692866CFDd9D9F6AcDe8597",
+      "p": "0x267EbfbcBb7020F200c2749Ee441E12574d60C6c",
       "t": "2026-09-22T23:16:11Z",
-      "w": "treasury_safe_eth"
+      "w": "safe2_eth"
     },
     {
       "a": 1000.11,
@@ -13688,14 +13512,14 @@
     {
       "a": 50000.0,
       "c": "ethereum",
-      "d": "in",
+      "d": "out",
       "h": "0xf2255abf09e69c27a87009791f49c074d9342487d035c6909c8187bf76b6b64a",
       "i": 88,
       "m": "0x6a761202",
       "mirrored": true,
-      "p": "0x267EbfbcBb7020F200c2749Ee441E12574d60C6c",
+      "p": "0xE80F92077131b9890599E418AE323de71cE1C35a",
       "t": "2026-09-23T21:25:11Z",
-      "w": "eth_deposit"
+      "w": "treasury_safe_eth"
     },
     {
       "a": 313.7,
@@ -13733,14 +13557,14 @@
     {
       "a": 50000.0,
       "c": "base",
-      "d": "in",
+      "d": "out",
       "h": "0x25165f25037a156f3f2a87d0dbefdba085595adc7221963cb0a580f63d42d1d0",
       "i": 368,
       "m": "0x6a761202",
       "mirrored": true,
-      "p": "0x267EbfbcBb7020F200c2749Ee441E12574d60C6c",
+      "p": "0x55133c825603E6A5b9E911ABAb23e75Dc3Bb07aF",
       "t": "2026-09-23T21:47:41Z",
-      "w": "base_contract"
+      "w": "treasury_safe_base"
     },
     {
       "a": 15.72,
@@ -14251,14 +14075,14 @@
     {
       "a": 100000.0,
       "c": "base",
-      "d": "in",
+      "d": "out",
       "h": "0x968a756f8ebd198066ab66f4c4cce79bc70334d16fff2c5b196620559d30c038",
       "i": 592,
       "m": "0x6a761202",
       "mirrored": true,
-      "p": "0x267EbfbcBb7020F200c2749Ee441E12574d60C6c",
+      "p": "0x55133c825603E6A5b9E911ABAb23e75Dc3Bb07aF",
       "t": "2026-09-24T19:27:21Z",
-      "w": "base_contract"
+      "w": "treasury_safe_base"
     },
     {
       "a": 0.0,
@@ -16155,14 +15979,14 @@
     {
       "a": 50000.0,
       "c": "arbitrum",
-      "d": "in",
+      "d": "out",
       "h": "0x7d734e841567136f08a439dc260a745440fc172dd1484837fa34718600701bb2",
       "i": 1,
       "m": "0x6a761202",
       "mirrored": true,
-      "p": "0x267EbfbcBb7020F200c2749Ee441E12574d60C6c",
+      "p": "0xB2F86eAE1197032Fa85389cc6c0F3b06B58Dd1Ea",
       "t": "2026-09-25T22:58:26Z",
-      "w": "arb_contract"
+      "w": "treasury_safe_arb"
     },
     {
       "a": 0.0,
@@ -17784,14 +17608,14 @@
     {
       "a": 22609.34,
       "c": "base",
-      "d": "in",
+      "d": "out",
       "h": "0xa10a72526211c598f4cb8d26a926d1893d7a77dd59eecb74cc1446e3bb53208c",
       "i": 98,
       "m": "0x6a761202",
       "mirrored": true,
-      "p": "0x267EbfbcBb7020F200c2749Ee441E12574d60C6c",
+      "p": "0x55133c825603E6A5b9E911ABAb23e75Dc3Bb07aF",
       "t": "2026-09-26T22:50:23Z",
-      "w": "base_contract"
+      "w": "treasury_safe_base"
     },
     {
       "a": 0.0,
@@ -19380,14 +19204,14 @@
     {
       "a": 49950.0,
       "c": "arbitrum",
-      "d": "in",
+      "d": "out",
       "h": "0x397106bf33f98155f441a720d546309aee649447270e5d18194d8691155b5b17",
       "i": 1,
       "m": "0x6a761202",
       "mirrored": true,
-      "p": "0x267EbfbcBb7020F200c2749Ee441E12574d60C6c",
+      "p": "0xB2F86eAE1197032Fa85389cc6c0F3b06B58Dd1Ea",
       "t": "2026-09-28T20:28:00Z",
-      "w": "arb_contract"
+      "w": "treasury_safe_arb"
     },
     {
       "a": 0.0,
@@ -28599,14 +28423,14 @@
     {
       "a": 99900.0,
       "c": "arbitrum",
-      "d": "in",
+      "d": "out",
       "h": "0xd773ac24befdf2d922b2941610534d0b47c35b90f09f022be4c6f5c4e943996d",
       "i": 5,
       "m": "0x6a761202",
       "mirrored": true,
-      "p": "0x267EbfbcBb7020F200c2749Ee441E12574d60C6c",
+      "p": "0xB2F86eAE1197032Fa85389cc6c0F3b06B58Dd1Ea",
       "t": "2026-10-01T09:07:26Z",
-      "w": "arb_contract"
+      "w": "treasury_safe_arb"
     },
     {
       "a": 0.0,
@@ -32791,14 +32615,14 @@
     {
       "a": 100.0,
       "c": "arbitrum",
-      "d": "in",
+      "d": "out",
       "h": "0xbffb07123ec39c115aa3f0d83572f8130a2585e62fe1ae2dd1065f49400def36",
       "i": 1,
       "m": "0x6a761202",
       "mirrored": true,
-      "p": "0x267EbfbcBb7020F200c2749Ee441E12574d60C6c",
+      "p": "0xB2F86eAE1197032Fa85389cc6c0F3b06B58Dd1Ea",
       "t": "2026-10-01T18:27:58Z",
-      "w": "arb_contract"
+      "w": "treasury_safe_arb"
     },
     {
       "a": 754.55,
@@ -33166,14 +32990,14 @@
     {
       "a": 399620.0,
       "c": "arbitrum",
-      "d": "in",
+      "d": "out",
       "h": "0x0e125a499b83985b0dfeeea9803398647e1e0a93545326c05e48cd1b239931b6",
       "i": 2,
       "m": "0x6a761202",
       "mirrored": true,
-      "p": "0x267EbfbcBb7020F200c2749Ee441E12574d60C6c",
+      "p": "0xB2F86eAE1197032Fa85389cc6c0F3b06B58Dd1Ea",
       "t": "2026-10-01T18:45:08Z",
-      "w": "arb_contract"
+      "w": "treasury_safe_arb"
     },
     {
       "a": 0.0,
@@ -45718,14 +45542,14 @@
     {
       "a": 99900.0,
       "c": "arbitrum",
-      "d": "in",
+      "d": "out",
       "h": "0xd21eaf5b9cdc741a9bba502566f7b68ed161422e067f918771b21c0262df9667",
       "i": 1,
       "m": "0x6a761202",
       "mirrored": true,
-      "p": "0x267EbfbcBb7020F200c2749Ee441E12574d60C6c",
+      "p": "0xB2F86eAE1197032Fa85389cc6c0F3b06B58Dd1Ea",
       "t": "2026-10-03T01:09:36Z",
-      "w": "arb_contract"
+      "w": "treasury_safe_arb"
     },
     {
       "a": 400000.0,
@@ -61903,14 +61727,14 @@
     {
       "a": 199070.0,
       "c": "arbitrum",
-      "d": "out",
+      "d": "in",
       "h": "0x4cd29a3b21b750fd6365ec4cf1bb8e187e8b9cf8143d83df317fd02dec56d82a",
       "i": 1,
       "m": "0x6a761202",
       "mirrored": true,
-      "p": "0xB2F86eAE1197032Fa85389cc6c0F3b06B58Dd1Ea",
+      "p": "0x267EbfbcBb7020F200c2749Ee441E12574d60C6c",
       "t": "2026-10-05T23:18:14Z",
-      "w": "treasury_safe_arb"
+      "w": "arb_contract"
     },
     {
       "a": 0.0,
@@ -62936,14 +62760,14 @@
     {
       "a": 200000.0,
       "c": "ethereum",
-      "d": "out",
+      "d": "in",
       "h": "0x78bd1e7bf2ba74e30ee3ff0e302160fec2b164f541c80cad89e5b68f1dbbacb4",
       "i": 417,
       "m": "0x710a9f68",
       "mirrored": true,
-      "p": "0x0e66f5443Db92423b692866CFDd9D9F6AcDe8597",
+      "p": "0x267EbfbcBb7020F200c2749Ee441E12574d60C6c",
       "t": "2026-10-23T19:38:35Z",
-      "w": "treasury_safe_eth"
+      "w": "safe2_eth"
     },
     {
       "a": 400000.0,
@@ -65438,266 +65262,266 @@
     {
       "a": 50000.0,
       "c": "ethereum",
-      "d": "out",
+      "d": "in",
       "h": "0x074e4333e589cf6347bc06645323b6d3d53a63d0ce1d18b65e7095f1012e9bbb",
       "i": 166,
       "m": "0x6a761202",
       "mirrored": true,
-      "p": "0xE80F92077131b9890599E418AE323de71cE1C35a",
+      "p": "0x267EbfbcBb7020F200c2749Ee441E12574d60C6c",
       "t": "2026-09-03T20:54:47Z",
-      "w": "treasury_safe_eth"
+      "w": "eth_deposit"
     },
     {
       "a": 10000.0,
       "c": "base",
-      "d": "out",
+      "d": "in",
       "h": "0x28add7175e6ab38b88262c897c76f50ac5deae8cb322f098f3d48ac6d7e846d0",
       "i": 103,
       "m": "0x6a761202",
       "mirrored": true,
-      "p": "0x55133c825603E6A5b9E911ABAb23e75Dc3Bb07aF",
+      "p": "0x267EbfbcBb7020F200c2749Ee441E12574d60C6c",
       "t": "2026-09-03T21:49:35Z",
-      "w": "treasury_safe_base"
+      "w": "base_contract"
     },
     {
       "a": 10000.0,
       "c": "arbitrum",
-      "d": "out",
+      "d": "in",
       "h": "0x32a7d71672e2dfd396f8e796a360d46942a313f1534216be0580d5dfc189f239",
       "i": 1,
       "m": "0x6a761202",
       "mirrored": true,
-      "p": "0xB2F86eAE1197032Fa85389cc6c0F3b06B58Dd1Ea",
+      "p": "0x267EbfbcBb7020F200c2749Ee441E12574d60C6c",
       "t": "2026-09-03T21:50:12Z",
-      "w": "treasury_safe_arb"
+      "w": "arb_contract"
     },
     {
       "a": 20000.0,
       "c": "base",
-      "d": "out",
+      "d": "in",
       "h": "0x1135962c0aeca0dab7a7e39dc46fb6bc98ed95af8b9f442158e787cd737fb31b",
       "i": 250,
       "m": "0x6a761202",
       "mirrored": true,
-      "p": "0x55133c825603E6A5b9E911ABAb23e75Dc3Bb07aF",
+      "p": "0x267EbfbcBb7020F200c2749Ee441E12574d60C6c",
       "t": "2026-09-07T21:57:49Z",
-      "w": "treasury_safe_base"
+      "w": "base_contract"
     },
     {
       "a": 20000.0,
       "c": "base",
-      "d": "out",
+      "d": "in",
       "h": "0x4e77094bff26322be3b64a9745a647432b435d1cda74cbfd0fe8db40bb73bc51",
       "i": 597,
       "m": "0x6a761202",
       "mirrored": true,
-      "p": "0x55133c825603E6A5b9E911ABAb23e75Dc3Bb07aF",
+      "p": "0x267EbfbcBb7020F200c2749Ee441E12574d60C6c",
       "t": "2026-09-18T19:54:55Z",
-      "w": "treasury_safe_base"
+      "w": "base_contract"
     },
     {
       "a": 30000.0,
       "c": "base",
-      "d": "out",
+      "d": "in",
       "h": "0x82676ea2315b306fb92f2d4df0365f3b43146373e33b643dc8fe88fd1084687f",
       "i": 66,
       "m": "0x6a761202",
       "mirrored": true,
-      "p": "0x55133c825603E6A5b9E911ABAb23e75Dc3Bb07aF",
+      "p": "0x267EbfbcBb7020F200c2749Ee441E12574d60C6c",
       "t": "2026-09-18T19:55:47Z",
-      "w": "treasury_safe_base"
+      "w": "base_contract"
     },
     {
       "a": 30000.0,
       "c": "base",
-      "d": "out",
+      "d": "in",
       "h": "0xc8d55931beb20487b7c7c3a43154c2f99cd394bcb01d02f829724d8a304ea679",
       "i": 603,
       "m": "0x6a761202",
       "mirrored": true,
-      "p": "0x55133c825603E6A5b9E911ABAb23e75Dc3Bb07aF",
+      "p": "0x267EbfbcBb7020F200c2749Ee441E12574d60C6c",
       "t": "2026-09-21T23:00:23Z",
-      "w": "treasury_safe_base"
+      "w": "base_contract"
     },
     {
       "a": 10.0,
       "c": "ethereum",
-      "d": "in",
+      "d": "out",
       "h": "0x2588b0f300e6a5f6509ae97f2a4225592f27a080260c579229ae490a17dfe645",
       "i": 278,
       "m": "0x6a761202",
       "mirrored": true,
-      "p": "0x267EbfbcBb7020F200c2749Ee441E12574d60C6c",
+      "p": "0x0e66f5443Db92423b692866CFDd9D9F6AcDe8597",
       "t": "2026-09-22T22:27:23Z",
-      "w": "safe2_eth"
+      "w": "treasury_safe_eth"
     },
     {
       "a": 100000.0,
       "c": "ethereum",
-      "d": "out",
+      "d": "in",
       "h": "0x0c87e17ebd6390aa655785b537bb0c2d26d9a746df66d8bf69dd42068446ba2a",
       "i": 1368,
       "m": "0x6a761202",
       "mirrored": true,
-      "p": "0xE80F92077131b9890599E418AE323de71cE1C35a",
+      "p": "0x267EbfbcBb7020F200c2749Ee441E12574d60C6c",
       "t": "2026-09-22T22:35:35Z",
-      "w": "treasury_safe_eth"
+      "w": "eth_deposit"
     },
     {
       "a": 499990.0,
       "c": "ethereum",
-      "d": "in",
+      "d": "out",
       "h": "0xb01ab5d44d6e110e5e346fa6b4d8e46f8c99af0ceb0e3ba6071f02ae396ab728",
       "i": 925,
       "m": "0x6a761202",
       "mirrored": true,
-      "p": "0x267EbfbcBb7020F200c2749Ee441E12574d60C6c",
+      "p": "0x0e66f5443Db92423b692866CFDd9D9F6AcDe8597",
       "t": "2026-09-22T23:16:11Z",
-      "w": "safe2_eth"
-    },
-    {
-      "a": 50000.0,
-      "c": "ethereum",
-      "d": "out",
-      "h": "0xf2255abf09e69c27a87009791f49c074d9342487d035c6909c8187bf76b6b64a",
-      "i": 88,
-      "m": "0x6a761202",
-      "mirrored": true,
-      "p": "0xE80F92077131b9890599E418AE323de71cE1C35a",
-      "t": "2026-09-23T21:25:11Z",
       "w": "treasury_safe_eth"
     },
     {
       "a": 50000.0,
+      "c": "ethereum",
+      "d": "in",
+      "h": "0xf2255abf09e69c27a87009791f49c074d9342487d035c6909c8187bf76b6b64a",
+      "i": 88,
+      "m": "0x6a761202",
+      "mirrored": true,
+      "p": "0x267EbfbcBb7020F200c2749Ee441E12574d60C6c",
+      "t": "2026-09-23T21:25:11Z",
+      "w": "eth_deposit"
+    },
+    {
+      "a": 50000.0,
       "c": "base",
-      "d": "out",
+      "d": "in",
       "h": "0x25165f25037a156f3f2a87d0dbefdba085595adc7221963cb0a580f63d42d1d0",
       "i": 368,
       "m": "0x6a761202",
       "mirrored": true,
-      "p": "0x55133c825603E6A5b9E911ABAb23e75Dc3Bb07aF",
+      "p": "0x267EbfbcBb7020F200c2749Ee441E12574d60C6c",
       "t": "2026-09-23T21:47:41Z",
-      "w": "treasury_safe_base"
+      "w": "base_contract"
     },
     {
       "a": 100000.0,
       "c": "base",
-      "d": "out",
+      "d": "in",
       "h": "0x968a756f8ebd198066ab66f4c4cce79bc70334d16fff2c5b196620559d30c038",
       "i": 592,
       "m": "0x6a761202",
       "mirrored": true,
-      "p": "0x55133c825603E6A5b9E911ABAb23e75Dc3Bb07aF",
+      "p": "0x267EbfbcBb7020F200c2749Ee441E12574d60C6c",
       "t": "2026-09-24T19:27:21Z",
-      "w": "treasury_safe_base"
+      "w": "base_contract"
     },
     {
       "a": 50000.0,
       "c": "arbitrum",
-      "d": "out",
+      "d": "in",
       "h": "0x7d734e841567136f08a439dc260a745440fc172dd1484837fa34718600701bb2",
       "i": 1,
       "m": "0x6a761202",
       "mirrored": true,
-      "p": "0xB2F86eAE1197032Fa85389cc6c0F3b06B58Dd1Ea",
+      "p": "0x267EbfbcBb7020F200c2749Ee441E12574d60C6c",
       "t": "2026-09-25T22:58:26Z",
-      "w": "treasury_safe_arb"
+      "w": "arb_contract"
     },
     {
       "a": 22609.34,
       "c": "base",
-      "d": "out",
+      "d": "in",
       "h": "0xa10a72526211c598f4cb8d26a926d1893d7a77dd59eecb74cc1446e3bb53208c",
       "i": 98,
       "m": "0x6a761202",
       "mirrored": true,
-      "p": "0x55133c825603E6A5b9E911ABAb23e75Dc3Bb07aF",
+      "p": "0x267EbfbcBb7020F200c2749Ee441E12574d60C6c",
       "t": "2026-09-26T22:50:23Z",
-      "w": "treasury_safe_base"
+      "w": "base_contract"
     },
     {
       "a": 49950.0,
       "c": "arbitrum",
-      "d": "out",
+      "d": "in",
       "h": "0x397106bf33f98155f441a720d546309aee649447270e5d18194d8691155b5b17",
       "i": 1,
       "m": "0x6a761202",
       "mirrored": true,
-      "p": "0xB2F86eAE1197032Fa85389cc6c0F3b06B58Dd1Ea",
+      "p": "0x267EbfbcBb7020F200c2749Ee441E12574d60C6c",
       "t": "2026-09-28T20:28:00Z",
-      "w": "treasury_safe_arb"
+      "w": "arb_contract"
     },
     {
       "a": 99900.0,
       "c": "arbitrum",
-      "d": "out",
+      "d": "in",
       "h": "0xd773ac24befdf2d922b2941610534d0b47c35b90f09f022be4c6f5c4e943996d",
       "i": 5,
       "m": "0x6a761202",
       "mirrored": true,
-      "p": "0xB2F86eAE1197032Fa85389cc6c0F3b06B58Dd1Ea",
+      "p": "0x267EbfbcBb7020F200c2749Ee441E12574d60C6c",
       "t": "2026-10-01T09:07:26Z",
-      "w": "treasury_safe_arb"
+      "w": "arb_contract"
     },
     {
       "a": 100.0,
       "c": "arbitrum",
-      "d": "out",
+      "d": "in",
       "h": "0xbffb07123ec39c115aa3f0d83572f8130a2585e62fe1ae2dd1065f49400def36",
       "i": 1,
       "m": "0x6a761202",
       "mirrored": true,
-      "p": "0xB2F86eAE1197032Fa85389cc6c0F3b06B58Dd1Ea",
+      "p": "0x267EbfbcBb7020F200c2749Ee441E12574d60C6c",
       "t": "2026-10-01T18:27:58Z",
-      "w": "treasury_safe_arb"
+      "w": "arb_contract"
     },
     {
       "a": 399620.0,
       "c": "arbitrum",
-      "d": "out",
+      "d": "in",
       "h": "0x0e125a499b83985b0dfeeea9803398647e1e0a93545326c05e48cd1b239931b6",
       "i": 2,
       "m": "0x6a761202",
       "mirrored": true,
-      "p": "0xB2F86eAE1197032Fa85389cc6c0F3b06B58Dd1Ea",
+      "p": "0x267EbfbcBb7020F200c2749Ee441E12574d60C6c",
       "t": "2026-10-01T18:45:08Z",
-      "w": "treasury_safe_arb"
+      "w": "arb_contract"
     },
     {
       "a": 99900.0,
       "c": "arbitrum",
-      "d": "out",
+      "d": "in",
       "h": "0xd21eaf5b9cdc741a9bba502566f7b68ed161422e067f918771b21c0262df9667",
       "i": 1,
       "m": "0x6a761202",
       "mirrored": true,
-      "p": "0xB2F86eAE1197032Fa85389cc6c0F3b06B58Dd1Ea",
+      "p": "0x267EbfbcBb7020F200c2749Ee441E12574d60C6c",
       "t": "2026-10-03T01:09:36Z",
-      "w": "treasury_safe_arb"
+      "w": "arb_contract"
     },
     {
       "a": 199070.0,
       "c": "arbitrum",
-      "d": "in",
+      "d": "out",
       "h": "0x4cd29a3b21b750fd6365ec4cf1bb8e187e8b9cf8143d83df317fd02dec56d82a",
       "i": 1,
       "m": "0x6a761202",
       "mirrored": true,
-      "p": "0x267EbfbcBb7020F200c2749Ee441E12574d60C6c",
+      "p": "0xB2F86eAE1197032Fa85389cc6c0F3b06B58Dd1Ea",
       "t": "2026-10-05T23:18:14Z",
-      "w": "arb_contract"
+      "w": "treasury_safe_arb"
     },
     {
       "a": 200000.0,
       "c": "ethereum",
-      "d": "in",
+      "d": "out",
       "h": "0x78bd1e7bf2ba74e30ee3ff0e302160fec2b164f541c80cad89e5b68f1dbbacb4",
       "i": 417,
       "m": "0x710a9f68",
       "mirrored": true,
-      "p": "0x267EbfbcBb7020F200c2749Ee441E12574d60C6c",
+      "p": "0x0e66f5443Db92423b692866CFDd9D9F6AcDe8597",
       "t": "2026-10-23T19:38:35Z",
-      "w": "safe2_eth"
+      "w": "treasury_safe_eth"
     }
   ],
   "lookback_days": 90,
